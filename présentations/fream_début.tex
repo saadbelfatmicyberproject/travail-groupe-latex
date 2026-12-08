@@ -1,18 +1,50 @@
 \documentclass[aspectratio=169,10pt]{beamer}
 
+%==================== PACKAGES ====================
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[french]{babel}
+\usepackage[table]{xcolor}
+\usepackage{lmodern}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{ragged2e}
 \usepackage{graphicx}
-\usepackage{xcolor}
 
+%==================== COULEURS ====================
 \definecolor{Marine}{HTML}{172554}
+\definecolor{Violet}{HTML}{6D5BD0}
+\definecolor{Gris}{HTML}{DCE3EF}
+\definecolor{Fond}{HTML}{F8FAFC}
+\definecolor{Vert}{HTML}{16A34A}
+\definecolor{Texte}{HTML}{26334D}
 
+%==================== CONFIGURATION BEAMER ====================
 \usetheme{Madrid}
+\usecolortheme{dolphin}
 \setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{
+	\hfill
+	\color{Marine}\insertframenumber
+	\hspace{0.4cm}\vspace{0.25cm}
+}
 
+\setbeamercolor{normal text}{fg=Texte,bg=Fond}
+\setbeamercolor{frametitle}{fg=Marine,bg=Fond}
+\setbeamerfont{frametitle}{series=\bfseries,size=\Large}
+
+\setbeamercolor{structure}{fg=Violet}
+\setbeamertemplate{itemize item}
+{\color{Violet}\small$\blacktriangleright$}
+
+\setbeamercolor{block title}{fg=white,bg=Marine}
+\setbeamercolor{block body}{fg=Texte,bg=Gris}
+
+%==================== COMMANDES ====================
+\newcommand{\motcle}[1]{\textcolor{Violet}{\textbf{#1}}}
+
+%================================================
 \begin{document}
-	
 	\begin{frame}[plain]
 		\vspace*{-0.7cm}
 		\centering
@@ -21,7 +53,11 @@
 		
 		\vspace{0.4cm}
 		
+		{\color{Marine}\Large\bfseries PRÉSENTATION ACADÉMIQUE}
+		
 	
+		
+		
 		{\color{Marine}\LARGE\bfseries
 			Les modèles de langage de grande taille (LLM)}
 		
@@ -51,4 +87,3 @@
 		\end{columns}
 	\end{frame}
 	
-\end{document}
