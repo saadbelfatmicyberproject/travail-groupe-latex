@@ -1,361 +1,157 @@
-
 \documentclass[aspectratio=169,10pt]{beamer}
-
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[french]{babel}
 \usepackage{lmodern}
-\usepackage{xcolor}
-\usepackage{array}
-\usepackage{colortbl}
-
-% Theme et couleurs
 \usetheme{Madrid}
 \usecolortheme{dolphin}
-
-\definecolor{Marine}{HTML}{172554}
-\definecolor{Violet}{HTML}{6D5BD0}
-\definecolor{Gris}{HTML}{DCE3EF}
-\definecolor{Fond}{HTML}{F8FAFC}
-\definecolor{Texte}{HTML}{26334D}
-
-% Configuration generale
-\setbeamercolor{normal text}{fg=Texte,bg=Fond}
-\setbeamercolor{frametitle}{fg=Marine,bg=Fond}
-\setbeamercolor{structure}{fg=Violet}
-\setbeamercolor{block title}{fg=white,bg=Marine}
-\setbeamercolor{block body}{fg=Texte,bg=Gris}
-
-% Suppression du pied de page
 \setbeamertemplate{footline}{}
-\setbeamertemplate{navigation symbols}{}
 
 \begin{document}
-	
-	%------------------------------------------------
-	% SLIDE 1
-	%------------------------------------------------
-	
 	\begin{frame}{Les critères d'évaluation des LLM}
-		
 		\begin{center}
-			{\Large\textbf{\textcolor{Marine}{Évaluation des LLM}}}
+			\textbf{Évaluation des LLM}
 		\end{center}
-		
-		\vspace{0.3cm}
-		
 		\begin{columns}[T]
-			
 			\column{0.48\textwidth}
-			
 			\begin{block}{Précision}
-				\centering
-				Exactitude des réponses
+				Exactitude des réponses produites.
 			\end{block}
-			
-			\vspace{0.15cm}
-			
 			\begin{block}{Pertinence}
-				\centering
-				Adaptation au contexte
+				Adaptation des réponses au contexte.
 			\end{block}
-			
 			\column{0.48\textwidth}
-			
 			\begin{block}{Cohérence}
-				\centering
-				Logique du contenu
+				Logique et organisation du contenu.
 			\end{block}
-			
-			\vspace{0.15cm}
-			
 			\begin{block}{Rapidité}
-				\centering
-				Temps de réponse
+				Mesure du temps de réponse.
 			\end{block}
-			
 		\end{columns}
-		
 		\vspace{0.25cm}
-		
-		\textbf{\textcolor{Violet}{Objectif de l'évaluation :}}
-		
-		Mesurer la qualité des réponses produites par les modèles
-		selon plusieurs critères complémentaires.
-		
+		\textbf{Objectif :}
+		Mesurer la qualité des réponses selon plusieurs critères complémentaires.
 	\end{frame}
-	
-	%------------------------------------------------
-	% SLIDE 2
-	%------------------------------------------------
-	
 	\begin{frame}{Les méthodes d'évaluation des performances}
-		
-		\begin{block}{Jeux de données et scénarios de test}
-			\centering
-			Base utilisée pour tester les performances des modèles.
-		\end{block}
-		
-		\vspace{0.3cm}
-		
+		\begin{center}
+			Jeux de données et scénarios de test :
+			base utilisée pour tester les performances des modèles.
+		\end{center}
 		\begin{columns}[T]
-			
 			\column{0.32\textwidth}
-			
 			\begin{block}{Évaluation humaine}
-				\centering
-				Jugement des experts
+				Jugement des experts.
 			\end{block}
-			
 			\column{0.32\textwidth}
-			
 			\begin{block}{Évaluation automatique}
-				\centering
-				Métriques et scores
+				Métriques et scores.
 			\end{block}
-			
 			\column{0.32\textwidth}
-			
 			\begin{block}{Comparaison}
-				\centering
-				Référence et résultats
+				Référence et résultats.
 			\end{block}
-			
 		\end{columns}
-		
-		\vspace{0.4cm}
-		
-		\textbf{\textcolor{Violet}{Analyse et interprétation des résultats}}
-		
-		\vspace{0.2cm}
-		
-		\textbf{Principe :}
-		
-		Combiner plusieurs méthodes permet d'obtenir une évaluation
-		plus complète, objective et fiable des performances.
-		
+		\vspace{0.25cm}
+		\textbf{Analyse et interprétation des résultats}
+		Combiner plusieurs méthodes permet d'obtenir une évaluation plus complète, objective et fiable des performances.
 	\end{frame}
-	
-	%------------------------------------------------
-	% SLIDE 3
-	%------------------------------------------------
-	
 	\begin{frame}{Les stratégies d'optimisation des LLM}
-		
 		\begin{columns}[T]
-			
 			\column{0.32\textwidth}
-			
 			\begin{block}{Prompt Engineering}
-				\centering
-				Amélioration des instructions
-				et des requêtes
+				Amélioration des instructions et des requêtes.
 			\end{block}
-			
 			\column{0.32\textwidth}
-			
 			\begin{block}{Fine-tuning}
-				\centering
-				Adaptation du modèle
-				à des tâches spécifiques
-			\end{block}
-			
+				Adaptation du modèle aux tâches spécifiques.
+			\end{block}			
 			\column{0.32\textwidth}
-			
 			\begin{block}{Données de qualité}
-				\centering
-				Nettoyage et enrichissement
-				des données
+				Nettoyage et enrichissement des données.
 			\end{block}
-			
-		\end{columns}
-		
-		\vspace{0.3cm}
-		
-		\textbf{\textcolor{Violet}{Objectif :}}
-		
-		Améliorer la qualité, la précision et l'efficacité des LLM.
-		
-		\vspace{0.2cm}
-		
+		\end{columns}	
+		\vspace{0.25cm}	
+		\textbf{Objectif :}	
+		Améliorer la qualité, la précision et l'efficacité des LLM.	
 		\begin{itemize}
-			
 			\item Réduire les erreurs et les réponses imprécises.
-			
 			\item Adapter le modèle aux besoins des utilisateurs.
-			
 			\item Optimiser l'utilisation des ressources informatiques.
-			
 		\end{itemize}
-		
 	\end{frame}
-	
-	%------------------------------------------------
-	% SLIDE 4
-	%------------------------------------------------
-	
-	\begin{frame}{La validation des résultats après l'optimisation}
-		
-		\begin{center}
-			
-			\renewcommand{\arraystretch}{1.8}
-			
-			\begin{tabular}{
-					|>{\centering\arraybackslash}p{2.3cm}
-					|>{\centering\arraybackslash}p{3.4cm}
-					|>{\centering\arraybackslash}p{3.4cm}|
-				}
-				
-				\hline
-				
-				\rowcolor{Marine}
-				
-				\textcolor{white}{\textbf{Critères}} &
-				\textcolor{white}{\textbf{Avant optimisation}} &
-				\textcolor{white}{\textbf{Après optimisation}} \\
-				
-				\hline
-				
-				Précision &
-				Réponses parfois imprécises &
-				Réponses plus exactes \\
-				
-				\hline
-				
-				Cohérence &
-				Incohérences possibles &
-				Meilleure cohérence \\
-				
-				\hline
-				
-				Pertinence &
-				Adaptation limitée &
-				Réponses mieux adaptées \\
-				
-				\hline
-				
-			\end{tabular}
-			
-		\end{center}
-		
-		\vspace{0.4cm}
-		
-		\textbf{\textcolor{Violet}{Validation des résultats :}}
-		
+	\begin{frame}{La validation des résultats après l'optimisation}		
+		\begin{columns}[T]			
+			\column{0.32\textwidth}
+			\begin{block}{Précision}
+				Avant : réponses imprécises.				
+				Après : réponses plus exactes.
+			\end{block}			
+			\column{0.32\textwidth}
+			\begin{block}{Cohérence}
+				Avant : incohérences possibles.				
+				Après : meilleure cohérence.
+			\end{block}		
+			\column{0.32\textwidth}
+			\begin{block}{Pertinence}
+				Avant : adaptation limitée.				
+				Après : réponses mieux adaptées.
+			\end{block}			
+		\end{columns}		
+		\vspace{0.25cm}		
+		\textbf{Validation des résultats}		
 		\begin{itemize}
-			
 			\item Comparer les performances avant et après optimisation.
-			
 			\item Vérifier la stabilité et la qualité des réponses.
-			
 			\item Confirmer que les améliorations sont mesurables.
-			
-		\end{itemize}
-		
+		\end{itemize}		
 	\end{frame}
-	
-	%------------------------------------------------
-	% SLIDE 5
-	%------------------------------------------------
-	
 	\begin{frame}{Suivi des performances et détection des anomalies}
-		
-		\begin{columns}[T]
-			
+		\begin{columns}[T]		
 			\column{0.48\textwidth}
-			
 			\begin{block}{Collecte}
-				\centering
-				Mesure des indicateurs
-			\end{block}
-			
-			\vspace{0.2cm}
-			
+				Mesure des indicateurs.
+			\end{block}		
 			\begin{block}{Surveillance}
-				\centering
-				Suivi des performances
-			\end{block}
-			
+				Suivi des performances.
+			\end{block}			
 			\column{0.48\textwidth}
-			
 			\begin{block}{Détection}
-				\centering
-				Identification des anomalies
+				Identification des anomalies.
 			\end{block}
-			
-			\vspace{0.2cm}
-			
 			\begin{block}{Correction}
-				\centering
-				Ajustement du modèle
-			\end{block}
-			
-		\end{columns}
-		
-		\vspace{0.4cm}
-		
-		\textbf{\textcolor{Violet}{Indicateurs essentiels :}}
-		
-		Précision, temps de réponse, stabilité et qualité des résultats.
-		
-		\vspace{0.3cm}
-		
+				Ajustement du modèle.
+			\end{block}		
+		\end{columns}		
+		\vspace{0.25cm}		
+		\textbf{Indicateurs essentiels :}		
+		Précision, temps de réponse, stabilité et qualité des résultats.		
 		\begin{center}
-			\textbf{\textcolor{Marine}{Un processus continu de contrôle et d'amélioration}}
-		\end{center}
-		
+			\textbf{Un processus continu de contrôle et d'amélioration.}
+		\end{center}	
 	\end{frame}
-	
-	%------------------------------------------------
-	% SLIDE 6
-	%------------------------------------------------
-	
-	\begin{frame}{Perspectives d'amélioration et évolutions technologiques}
-		
-		\begin{columns}[T]
-			
+	\begin{frame}{Perspectives d'amélioration et évolutions technologiques}		
+		\begin{columns}[T]		
 			\column{0.32\textwidth}
-			
 			\begin{block}{Performance}
-				\centering
-				Amélioration de la précision.
-				
+				Amélioration de la précision.				
 				Réduction des erreurs.
-			\end{block}
-			
+			\end{block}		
 			\column{0.32\textwidth}
-			
 			\begin{block}{Fiabilité}
-				\centering
-				Renforcement de la sécurité.
-				
+				Renforcement de la sécurité.				
 				Meilleure cohérence.
-			\end{block}
-			
+			\end{block}			
 			\column{0.32\textwidth}
-			
 			\begin{block}{Innovation}
-				\centering
-				Nouvelles architectures.
-				
+				Nouvelles architectures.			
 				Optimisation des ressources.
-			\end{block}
-			
-		\end{columns}
-		
-		\vspace{0.4cm}
-		
-		\textbf{\textcolor{Violet}{Objectif :}}
-		
-		Faire évoluer les LLM pour répondre aux besoins futurs
-		tout en améliorant leur qualité et leur efficacité.
-		
-		\vspace{0.3cm}
-		
+			\end{block}		
+		\end{columns}	
+		\vspace{0.25cm}	
+		\textbf{Objectif :}
+		Faire évoluer les LLM pour répondre aux besoins futurs tout en améliorant leur qualité et leur efficacité.	
 		\begin{center}
-			\textbf{\textcolor{Marine}{Vers une amélioration continue des capacités des LLM}}
-		\end{center}
-		
+			\textbf{Vers une amélioration continue des capacités des LLM.}
+		\end{center}		
 	\end{frame}
-	
 \end{document}
