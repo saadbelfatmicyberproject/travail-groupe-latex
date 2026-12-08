@@ -1,364 +1,264 @@
-
 \documentclass[12pt,a4paper]{article}
 
-% ================= PACKAGES =================
-
+%==================== PACKAGES ====================
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage[french]{babel}
+\usepackage{xcolor}
 \usepackage{newtxtext,newtxmath}
 \usepackage{geometry}
-\usepackage{xcolor}
-\usepackage{titlesec}
 \usepackage{setspace}
-\usepackage{microtype}
-\usepackage{enumitem}
-\usepackage{fancyhdr}
-\usepackage{hyperref}
-\usepackage{csquotes}
-\usepackage{colortbl}
-\usepackage{array}
 
-% ================= GEOMETRIE =================
+\geometry{margin=2.5cm}
+\setstretch{1.2}
 
-\geometry{
-    a4paper,
-    left=2.7cm,
-    right=2.7cm,
-    top=2.5cm,
-    bottom=2.5cm
-}
+%==================== COULEURS ====================
+\definecolor{bleu}{RGB}{0,80,160}
 
-% ================= ESPACEMENT =================
-
-\onehalfspacing
-
-\setlength{\parindent}{0.7cm}
-\setlength{\parskip}{5pt}
-
-% ================= COULEURS =================
-
-\definecolor{BleuPrincipal}{RGB}{20,65,115}
-\definecolor{BleuSecondaire}{RGB}{40,95,150}
-\definecolor{NoirTexte}{RGB}{25,25,25}
-
-\color{NoirTexte}
-
-% ================= FORMAT DES TITRES =================
-
-\titleformat{\section}
-{\color{BleuPrincipal}\normalfont\Large\bfseries}
-{\thesection.}{0.6em}{}
-
-\titleformat{\subsection}
-{\color{BleuSecondaire}\normalfont\large\bfseries}
-{\thesubsection}{0.6em}{}
-
-\titleformat{\subsubsection}
-{\color{BleuSecondaire}\normalfont\normalsize\bfseries}
-{\thesubsubsection}{0.6em}{}
-
-\titlespacing*{\section}{0pt}{20pt}{10pt}
-\titlespacing*{\subsection}{0pt}{15pt}{7pt}
-\titlespacing*{\subsubsection}{0pt}{12pt}{5pt}
-
-% ================= HEADER ET FOOTER =================
-
-\pagestyle{fancy}
-
-\fancyhf{}
-
-\fancyhead[R]{\small\textcolor{BleuPrincipal}
-{Large Language Models}}
-
-\fancyfoot[C]{\thepage}
-
-\renewcommand{\headrulewidth}{0.4pt}
-\renewcommand{\footrulewidth}{0pt}
-
-% ================= HYPERREF =================
-
-\hypersetup{
-    colorlinks=true,
-    linkcolor=BleuPrincipal,
-    citecolor=BleuSecondaire,
-    urlcolor=BleuSecondaire,
-    pdftitle={Étude générale des Large Language Models},
-    pdfauthor={Rapport scientifique}
-}
-
-% ==================================================
-%                  DOCUMENT
-% ==================================================
-
+%==================== DOCUMENT ====================
 \begin{document}
-
-% ================= APPLICATIONS DES LLM =================
-
-\section{Applications des Large Language Models}
-
-Les Large Language Models (LLM) occupent aujourd'hui
-une place importante dans plusieurs domaines de la vie.
-Grâce à leur capacité à comprendre et à générer du langage
-naturel, ils permettent d'assister les utilisateurs dans
-différentes tâches, notamment dans les études, le travail,
-la création et la vie quotidienne.
-
-Ces modèles, tels que ChatGPT, Gemini et Claude, offrent
-de nombreuses possibilités pour faciliter l'accès à
-l'information, améliorer la productivité et stimuler
-la créativité.
-
-% ================= 1. ETUDES =================
-
-\subsection{Applications dans les études}
-
-Les LLM représentent des outils utiles pour les étudiants
-et les enseignants. Ils facilitent l'apprentissage,
-expliquent des notions complexes et accompagnent les
-utilisateurs dans leurs activités académiques.
-
-Parmi leurs principales utilisations dans le domaine
-des études, on peut citer :
-
-\begin{itemize}[leftmargin=1cm]
-
-    \item \textbf{Explication des cours :}
-    Les LLM peuvent expliquer des concepts difficiles
-    dans différentes matières, comme les mathématiques,
-    l'informatique, la physique ou les langues.
-
-    \item \textbf{Résumé des documents :}
-    Ils peuvent résumer des cours, des articles
-    scientifiques et des documents volumineux afin
-    de faciliter la révision.
-
-    \item \textbf{Aide à la rédaction :}
-    Ils peuvent aider les étudiants à organiser leurs
-    idées, structurer leurs rapports et améliorer
-    la qualité de leurs textes.
-
-    \item \textbf{Apprentissage des langues :}
-    Ils permettent de pratiquer une langue étrangère,
-    corriger les erreurs grammaticales et proposer
-    des exercices adaptés.
-
-    \item \textbf{Préparation aux examens :}
-    Ils peuvent générer des quiz, des questions
-    d'entraînement et des exercices avec des explications.
-
-\end{itemize}
-
-\textbf{Exemple d'utilisation :}
-
-Un étudiant qui prépare un examen en intelligence
-artificielle peut demander à ChatGPT d'expliquer
-le fonctionnement du réseau de neurones Transformer,
-de résumer son cours et de générer des questions
-pour tester ses connaissances.
-
-% ================= 2. TRAVAIL =================
-
-\subsection{Applications dans le travail}
-
-Dans le monde professionnel, les LLM contribuent
-à améliorer la productivité et à simplifier plusieurs
-tâches administratives, techniques et organisationnelles.
-
-Leurs principales applications dans le travail sont :
-
-\begin{itemize}[leftmargin=1cm]
-
-    \item \textbf{Rédaction professionnelle :}
-    Ils peuvent rédiger des e-mails, des rapports,
-    des comptes rendus et des documents professionnels.
-
-    \item \textbf{Analyse de documents :}
-    Ils peuvent aider à analyser de longs textes,
-    extraire des informations importantes et organiser
-    les données sous forme de résumés.
-
-    \item \textbf{Programmation informatique :}
-    Ils peuvent proposer du code, expliquer des erreurs,
-    corriger des programmes et accompagner les développeurs
-    dans la résolution de problèmes.
-
-    \item \textbf{Service client :}
-    Ils peuvent alimenter des assistants virtuels capables
-    de répondre automatiquement aux questions des clients.
-
-    \item \textbf{Organisation du travail :}
-    Ils peuvent aider à préparer des plannings,
-    organiser des tâches et structurer des projets.
-
-\end{itemize}
-
-\textbf{Exemple d'utilisation :}
-
-Un employé peut utiliser un LLM pour rédiger rapidement
-un e-mail professionnel, résumer une réunion à partir
-de ses notes et préparer un rapport destiné à son équipe.
-
-% ================= 3. CREATION =================
-
-\subsection{Applications dans la création}
-
-Les LLM constituent également des outils intéressants
-pour les activités créatives. Ils peuvent accompagner
-les créateurs dans la production de nouvelles idées
-et la réalisation de différents contenus.
-
-Voici quelques exemples d'applications :
-
-\begin{itemize}[leftmargin=1cm]
-
-    \item \textbf{Création de contenu :}
-    Ils peuvent générer des articles, des publications
-    pour les réseaux sociaux, des descriptions de produits
-    et des scénarios.
-
-    \item \textbf{Écriture créative :}
-    Ils peuvent aider à écrire des histoires, des dialogues,
-    des poèmes et des idées de romans.
-
-    \item \textbf{Marketing et publicité :}
-    Ils peuvent proposer des slogans, des campagnes
-    publicitaires et des idées pour promouvoir
-    une marque ou un produit.
-
-    \item \textbf{Développement d'idées :}
-    Ils peuvent suggérer des concepts originaux,
-    proposer différentes approches et accompagner
-    les créateurs dans leurs projets.
-
-    \item \textbf{Conception et multimédia :}
-    Ils peuvent aider à préparer des descriptions
-    pour la génération d'images, des scripts vidéo
-    et des contenus multimédias.
-
-\end{itemize}
-
-\textbf{Exemple d'utilisation :}
-
-Un créateur de contenu peut demander à un LLM de proposer
-des idées de vidéos, de rédiger un scénario et de préparer
-une description adaptée à une publication sur les réseaux
-sociaux.
-
-% ================= 4. VIE QUOTIDIENNE =================
-
-\subsection{Applications dans la vie quotidienne}
-
-Les LLM ne sont pas uniquement réservés aux étudiants
-et aux professionnels. Ils peuvent également faciliter
-plusieurs activités de la vie quotidienne en offrant
-une assistance accessible et personnalisée.
-
-Parmi leurs utilisations courantes, on trouve :
-
-\begin{itemize}[leftmargin=1cm]
-
-    \item \textbf{Recherche d'informations :}
-    Ils permettent d'obtenir rapidement des explications
-    et des réponses à différentes questions.
-
-    \item \textbf{Organisation personnelle :}
-    Ils peuvent aider à organiser un emploi du temps,
-    préparer une liste de tâches et planifier des activités.
-
-    \item \textbf{Cuisine :}
-    Ils peuvent proposer des recettes à partir des
-    ingrédients disponibles et expliquer les étapes
-    de préparation.
-
-    \item \textbf{Voyage :}
-    Ils peuvent aider à préparer un itinéraire,
-    proposer des activités touristiques et organiser
-    un programme de visite.
-
-    \item \textbf{Communication :}
-    Ils peuvent traduire des messages, corriger des textes
-    et aider à formuler des réponses adaptées
-    à différentes situations.
-
-\end{itemize}
-
-\textbf{Exemple d'utilisation :}
-
-Une personne qui souhaite organiser un voyage peut
-demander à un LLM de préparer un programme touristique,
-de proposer des activités selon son budget et de traduire
-des expressions utiles dans la langue du pays visité.
-
-% ================= 5. TABLEAU RECAPITULATIF =================
-
-\subsection{Synthèse des principales applications}
-
-Le tableau suivant présente une synthèse des domaines
-d'utilisation des Large Language Models et de leurs
-exemples les plus représentatifs.
-
-\begin{table}[htbp]
-\centering
-
-\renewcommand{\arraystretch}{1.5}
-
-\begin{tabular}{|p{3cm}|p{9cm}|}
-
-\hline
-
-\rowcolor{BleuPrincipal}
-
-\textcolor{white}{\textbf{Domaine}} &
-\textcolor{white}{\textbf{Exemples d'utilisation}} \\
-
-\hline
-
-Études &
-Résumé des cours, explication des concepts,
-préparation aux examens. \\
-
-\hline
-
-Travail &
-Rédaction d'e-mails, analyse de documents,
-programmation et service client. \\
-
-\hline
-
-Création &
-Rédaction d'articles, création de scénarios,
-marketing et génération d'idées. \\
-
-\hline
-
-Vie quotidienne &
-Organisation personnelle, traduction,
-cuisine et planification de voyages. \\
-
-\hline
-
-\end{tabular}
-
-\caption{Principaux domaines d'application des LLM}
-
-\end{table}
-
-% ================= 6. CONCLUSION =================
-
-\subsection{Conclusion}
-
-Les Large Language Models offrent de nombreuses
-possibilités d'utilisation dans différents aspects
-de la vie moderne. Ils facilitent l'apprentissage,
-améliorent l'efficacité au travail, stimulent
-la créativité et simplifient les activités quotidiennes.
-
-Cependant, leurs résultats doivent être vérifiés,
-car ils peuvent parfois produire des informations
-incorrectes ou imprécises. Ils doivent donc être
-considérés comme des outils d'assistance et non
-comme des remplaçants du jugement humain.
-
+	
+	\color{black}
+	
+	%==================== TITRE PRINCIPAL ====================
+	
+	\begin{center}
+		{\Huge\bfseries\textcolor{bleu}{Application des LLM}}
+	\end{center}
+	
+	\vspace{0.5cm}
+	
+	%==================== 1. LES ETUDES ====================
+	
+	\subsection*{\textcolor{bleu}{1. Utilisation dans les études}}
+	
+	Les LLM (Large Language Models) représentent aujourd'hui
+	des outils importants dans le domaine de l'éducation.
+	Grâce à leur capacité à comprendre et à générer du texte,
+	ils peuvent accompagner les étudiants tout au long de
+	leur parcours académique. Ils facilitent l'accès aux
+	connaissances et permettent d'adapter les explications
+	au niveau et aux besoins de chaque apprenant.
+	
+	L'un de leurs principaux avantages est la possibilité
+	d'expliquer des notions complexes avec des mots simples.
+	Lorsqu'un étudiant rencontre une difficulté dans un cours,
+	il peut demander une explication détaillée, accompagnée
+	d'exemples concrets et d'étapes successives. Cela peut
+	concerner différentes matières comme les mathématiques,
+	la physique, l'informatique, l'économie ou les langues.
+	
+	Les LLM peuvent également aider à organiser le travail
+	universitaire. Ils permettent de résumer des documents
+	volumineux, de dégager les idées principales d'un chapitre,
+	de préparer des fiches de révision et de construire
+	des plans pour les exposés et les recherches académiques.
+	Ils peuvent aussi générer des questions et des exercices
+	pour tester les connaissances et identifier les points
+	qui nécessitent davantage de révision.
+	
+	Dans l'apprentissage des langues étrangères, ces modèles
+	peuvent jouer un rôle particulièrement utile. Ils peuvent
+	corriger les erreurs grammaticales, améliorer la formulation
+	des phrases, expliquer le vocabulaire et simuler des
+	conversations afin de développer les compétences écrites
+	et orales des étudiants.
+	
+	Par exemple, un étudiant en informatique peut demander
+	à un LLM d'expliquer le fonctionnement d'un algorithme,
+	de commenter un programme ou de présenter les étapes
+	de résolution d'un exercice. De la même manière,
+	un étudiant en physique peut demander une explication
+	d'une loi scientifique avec des applications pratiques.
+	
+	Ainsi, les LLM constituent des assistants pédagogiques
+	qui favorisent l'apprentissage autonome, la compréhension
+	des cours et la préparation aux examens. Cependant,
+	ils ne remplacent ni les enseignants ni les efforts
+	personnels des étudiants. Les informations fournies
+	doivent être vérifiées et utilisées de manière critique.
+	
+	%==================== 2. LE TRAVAIL ====================
+	
+	\subsection*{\textcolor{bleu}{2. Utilisation dans le travail}}
+	
+	Dans le monde professionnel, les LLM occupent une place
+	de plus en plus importante grâce à leur capacité à traiter
+	des informations, à produire des textes et à assister
+	les utilisateurs dans différentes tâches. Leur utilisation
+	permet notamment de réduire le temps consacré aux activités
+	répétitives et d'améliorer l'organisation du travail.
+	
+	L'une de leurs applications les plus courantes concerne
+	la rédaction de documents professionnels. Ils peuvent
+	aider à préparer des rapports, rédiger des courriels,
+	corriger des textes, formuler des propositions et adapter
+	le style d'écriture selon le destinataire. Ils peuvent
+	également transformer des notes ou des informations
+	désorganisées en documents structurés et faciles à lire.
+	
+	Les LLM sont aussi utiles pour l'analyse et le traitement
+	de l'information. Ils peuvent résumer de longs rapports,
+	extraire les informations importantes, comparer plusieurs
+	documents et organiser des données sous forme de listes
+	ou de tableaux. Dans les entreprises, ces fonctionnalités
+	facilitent la préparation des réunions et la prise
+	de connaissance de documents complexes.
+	
+	Dans le domaine informatique, les LLM peuvent assister
+	les développeurs dans plusieurs étapes de programmation.
+	Ils peuvent proposer des exemples de code, expliquer
+	le fonctionnement d'un programme, détecter certaines
+	erreurs et suggérer des améliorations. Ils peuvent
+	également aider à comprendre des langages informatiques
+	et à rédiger une documentation technique.
+	
+	Dans les activités commerciales et administratives,
+	ils peuvent contribuer à la préparation de réponses
+	aux clients, à la rédaction de descriptions de produits
+	et à l'organisation de certaines tâches quotidiennes.
+	Ils peuvent aussi aider les équipes à trouver des idées,
+	préparer des présentations et structurer des projets.
+	
+	Par exemple, un employé peut utiliser un LLM pour résumer
+	un rapport de plusieurs pages, préparer un compte rendu
+	de réunion ou rédiger un courriel professionnel.
+	Un développeur peut, quant à lui, demander une explication
+	d'une fonction informatique ou une proposition de correction
+	pour un problème rencontré dans son code.
+	
+	En définitive, les LLM représentent des outils d'assistance
+	qui peuvent améliorer la productivité, faciliter
+	la communication et accélérer certaines opérations.
+	Toutefois, leur utilisation professionnelle nécessite
+	une vérification des résultats, notamment lorsque les
+	documents contiennent des informations confidentielles
+	ou des données importantes pour l'entreprise.
+	
+	%==================== 3. LA CREATION ====================
+	
+	\subsection*{\textcolor{bleu}{3. Utilisation dans la création}}
+	
+	Les LLM offrent de nouvelles possibilités dans les domaines
+	de la création et de l'innovation. Ils permettent aux
+	utilisateurs de développer leurs idées, d'explorer
+	différentes possibilités et de produire des contenus
+	adaptés à plusieurs objectifs. Ils peuvent ainsi intervenir
+	dans les activités littéraires, artistiques, numériques
+	et techniques.
+	
+	Dans le domaine de la rédaction, les LLM peuvent aider
+	à créer des histoires, des articles, des scénarios,
+	des dialogues et des textes publicitaires. Ils peuvent
+	proposer plusieurs versions d'un même texte, modifier
+	le ton d'une rédaction et adapter le contenu à un public
+	particulier. Ils sont également capables de corriger
+	et d'améliorer des textes déjà rédigés.
+	
+	La création de contenus numériques constitue également
+	un domaine d'application important. Les utilisateurs
+	peuvent s'en servir pour préparer des publications
+	sur les réseaux sociaux, trouver des sujets intéressants,
+	rédiger des descriptions de vidéos et élaborer des scripts.
+	Cela facilite la préparation de contenus destinés
+	à différents supports de communication.
+	
+	Les LLM peuvent aussi intervenir dans les premières
+	étapes d'un projet créatif. Lorsqu'une personne ne sait
+	pas comment commencer, elle peut demander des propositions
+	d'idées, comparer plusieurs concepts ou construire
+	un plan de réalisation. Cette assistance peut être utile
+	pour organiser la réflexion et dépasser certaines
+	difficultés rencontrées pendant le processus créatif.
+	
+	Dans le domaine de la programmation, ils peuvent aider
+	à développer des projets numériques en proposant
+	des structures de code, des fonctionnalités et des
+	solutions techniques. Ils peuvent également expliquer
+	des méthodes de développement et accompagner les
+	programmeurs dans la résolution de problèmes.
+	
+	Par exemple, un créateur de contenu peut utiliser un LLM
+	pour préparer le scénario d'une vidéo éducative,
+	trouver un titre attractif et rédiger sa description.
+	Un écrivain peut lui demander de proposer différentes
+	idées pour une histoire, tandis qu'un développeur
+	peut l'utiliser pour concevoir une fonctionnalité
+	dans une application.
+	
+	Les LLM ne remplacent cependant pas l'imagination,
+	l'expérience et le jugement humain. Leur rôle consiste
+	principalement à accompagner les créateurs, à proposer
+	des pistes de réflexion et à faciliter certaines étapes
+	de la réalisation. La sélection et la validation
+	du résultat final restent essentielles.
+	
+	%==================== 4. LA VIE QUOTIDIENNE ====================
+	
+	\subsection*{\textcolor{bleu}{4. Utilisation dans la vie quotidienne}}
+	
+	Dans la vie quotidienne, les LLM peuvent faciliter
+	de nombreuses activités personnelles et aider les
+	utilisateurs à organiser leur temps, rechercher des
+	informations et accomplir différentes tâches.
+	Grâce à une interaction en langage naturel, il est
+	possible de leur poser des questions et de recevoir
+	des réponses adaptées à une situation particulière.
+	
+	L'organisation personnelle constitue l'une de leurs
+	applications les plus pratiques. Ils peuvent aider
+	à préparer un planning hebdomadaire, organiser une liste
+	de tâches, définir des priorités et proposer une méthode
+	pour mieux gérer le temps. Ils peuvent également aider
+	à planifier des événements et à préparer des activités
+	en fonction des besoins de l'utilisateur.
+	
+	Dans le domaine de la cuisine et de l'alimentation,
+	les LLM peuvent proposer des recettes à partir des
+	ingrédients disponibles, expliquer les étapes d'une
+	préparation et suggérer des menus pour plusieurs jours.
+	Ils peuvent aussi aider à organiser une liste de courses
+	et à découvrir de nouvelles idées de repas.
+	
+	Pour les voyages et les déplacements, ils peuvent
+	contribuer à préparer un itinéraire, proposer des
+	activités à découvrir et organiser les différentes
+	étapes d'un séjour. Ils peuvent également aider
+	à traduire des phrases utiles dans une langue étrangère
+	et à comprendre certaines expressions utilisées
+	dans des situations courantes.
+	
+	La communication représente une autre application
+	importante. Les LLM peuvent rédiger des messages,
+	corriger des textes, traduire des documents et adapter
+	la formulation selon le contexte. Ils peuvent ainsi
+	faciliter les échanges personnels, scolaires
+	et professionnels.
+	
+	Ils peuvent également être utilisés pour obtenir
+	des explications générales sur différents sujets,
+	comprendre le fonctionnement de certains outils
+	ou apprendre de nouvelles compétences. Leur capacité
+	à reformuler les informations permet de rendre
+	certains sujets plus accessibles.
+	
+	Par exemple, une personne peut demander à un LLM
+	de préparer un programme pour sa semaine, de proposer
+	un itinéraire pour un voyage, de rédiger un message
+	important ou de traduire un texte dans une autre langue.
+	
+	Malgré ces avantages, il est important de garder
+	un regard critique sur les réponses obtenues.
+	Les LLM peuvent parfois fournir des informations
+	incorrectes, incomplètes ou dépassées. Les informations
+	importantes doivent donc être vérifiées auprès de
+	sources fiables, particulièrement lorsqu'elles concernent
+	des décisions administratives, financières ou personnelles.
+	
+	En conclusion, les LLM constituent des assistants
+	numériques polyvalents qui peuvent simplifier plusieurs
+	aspects de la vie quotidienne. Leur utilisation permet
+	de gagner du temps, de faciliter l'accès à l'information
+	et d'améliorer l'organisation des activités personnelles.
+	
 \end{document}
-
