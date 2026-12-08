@@ -186,4 +186,167 @@
 		
 		
 	\end{frame}
+	%==================== CHAPITRE 2 : CAPACITÉS ET LIMITES DES LLM (Mouad) ====================
+
+	\begin{frame}[plain]
+		\centering
+		\vspace{1cm}
+		\begin{block}{Chapitre 2}
+			\centering
+			\Large Capacités et limites des LLM
+		\end{block}
+	\end{frame}
+
+	%==================== SECTION 1 ====================
+	\begin{frame}[plain]{Les capacités des LLM}
+		\begin{columns}
+			\column{0.48\textwidth}
+			\begin{itemize}
+				\item Rédaction : textes, e-mails, rapports
+				\item Synthèse : résumé de documents
+				\item Traduction entre plusieurs langues
+			\end{itemize}
+			\column{0.48\textwidth}
+			\begin{itemize}
+				\item Programmation : générer et corriger du code
+				\item Assistance : explication, apprentissage
+				\item Multimodalité : images, tableaux, PDF
+			\end{itemize}
+		\end{columns}
+
+		\vspace{0.5cm}
+
+		\begin{block}{Polyvalence}
+			Un seul modèle peut réaliser des centaines de tâches
+			linguistiques différentes, sans programmation spécifique.
+		\end{block}
+	\end{frame}
+
+	\begin{frame}[plain]{D'où viennent ces capacités ?}
+		\begin{enumerate}
+			\item<1-> Données massives : livres, articles, sites web et code
+			\item<2-> Transformers : le mécanisme d'attention relie chaque
+			mot au contexte
+			\item<3-> Ajustement humain : réponses plus utiles et plus sûres
+			(RLHF)
+		\end{enumerate}
+
+		\pause
+		\pause
+		\pause
+
+		\begin{block}{Principe}
+			Le modèle prédit le token le plus probable selon le contexte.
+		\end{block}
+	\end{frame}
+
+	%==================== SECTION 2 ====================
+	\begin{frame}[plain]{Limite 1 : les hallucinations}
+		\begin{columns}
+			\column{0.52\textwidth}
+			\begin{itemize}
+				\item Le modèle peut inventer des faits, des chiffres
+				ou des références.
+				\item Il répond avec assurance, même lorsqu'il se trompe.
+				\item Cause : il produit un texte plausible,
+				pas forcément vrai.
+			\end{itemize}
+			\column{0.44\textwidth}
+			\begin{exampleblock}{Exemple}
+				On demande une bibliographie : le LLM peut citer un article
+				qui n'existe pas, avec un titre et des auteurs crédibles.
+			\end{exampleblock}
+		\end{columns}
+
+		\vspace{0.4cm}
+
+		\begin{block}{À retenir}
+			Une réponse fluide n'est pas forcément une réponse exacte.
+		\end{block}
+	\end{frame}
+
+	\begin{frame}[plain]{Limite 2 : connaissances figées et biais}
+		\begin{columns}
+			\column{0.48\textwidth}
+			\begin{block}{Connaissances figées}
+				\begin{itemize}
+					\item Les données d'entraînement s'arrêtent
+					à une date de coupure.
+					\item Sans accès à Internet, le modèle ignore
+					l'actualité récente.
+				\end{itemize}
+			\end{block}
+			\column{0.48\textwidth}
+			\begin{block}{Biais}
+				\begin{itemize}
+					\item Le modèle reproduit les stéréotypes
+					présents dans ses données.
+					\item Certaines langues et cultures sont
+					moins bien représentées.
+				\end{itemize}
+			\end{block}
+		\end{columns}
+	\end{frame}
+
+	\begin{frame}[plain]{Limite 3 : autres contraintes}
+		\begin{itemize}
+			\item Calcul et logique : erreurs sur des raisonnements longs
+			\pause
+			\item Contexte limité : quantité de texte traitée à la fois
+			\pause
+			\item Confidentialité : risque pour les données personnelles
+			\pause
+			\item Coût énergétique : entraînement et usage coûteux
+		\end{itemize}
+
+		\pause
+
+		\begin{block}{Attention}
+			Pas de compréhension réelle ni d'expérience du monde.
+		\end{block}
+	\end{frame}
+
+	%==================== SECTION 3 ====================
+	\begin{frame}[plain]{Capacités et limites : synthèse}
+		\begin{columns}
+			\column{0.48\textwidth}
+			\begin{block}{Capacités}
+				\begin{itemize}
+					\item Rapidité et productivité
+					\item Polyvalence des tâches
+					\item Multilingue
+					\item Aide à l'apprentissage
+					\item Génération de code
+				\end{itemize}
+			\end{block}
+			\column{0.48\textwidth}
+			\begin{block}{Limites}
+				\begin{itemize}
+					\item Hallucinations
+					\item Connaissances figées
+					\item Biais
+					\item Erreurs de raisonnement
+					\item Risques pour la vie privée
+				\end{itemize}
+			\end{block}
+		\end{columns}
+	\end{frame}
+
+	\begin{frame}[plain]{Bonnes pratiques d'utilisation}
+		\begin{enumerate}
+			\item Vérifier les informations importantes dans des sources fiables.
+			\item Formuler des prompts précis : contexte, rôle et contraintes.
+			\item Ne jamais partager de données personnelles ou confidentielles.
+			\item Garder un esprit critique : le LLM est un assistant,
+			pas une autorité.
+		\end{enumerate}
+
+		\vspace{0.4cm}
+
+		\begin{exampleblock}{Conclusion de la partie}
+			Les LLM sont des outils puissants, mais leurs réponses
+			doivent toujours être vérifiées par l'humain.
+		\end{exampleblock}
+	\end{frame}
+
 \end{document}
