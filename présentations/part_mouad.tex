@@ -3,370 +3,184 @@
 \usepackage[T1]{fontenc}
 \usepackage[french]{babel}
 \usepackage{lmodern}
-\usepackage{tikz}
-\usepackage{xcolor}
-\usepackage{ragged2e}
-\usepackage{array}
-\usepackage{colortbl}
 
-\usetikzlibrary{
-	arrows.meta,
-	positioning,
-	shapes.geometric,
-	fit,
-	calc
-}
+\usetheme{Madrid}
+\usecolortheme{dolphin}
 
-\definecolor{Marine}{HTML}{172554}
-\definecolor{Violet}{HTML}{6D5BD0}
-\definecolor{Gris}{HTML}{DCE3EF}
-\definecolor{Fond}{HTML}{F8FAFC}
-\definecolor{Texte}{HTML}{26334D}
-
-\usetheme{default}
+% Pas de bandeau en bas ni de symboles de navigation
+\setbeamertemplate{footline}{}
 \setbeamertemplate{navigation symbols}{}
 
-\setbeamertemplate{footline}{
-	\hfill
-	\color{Marine}\insertframenumber
-	\hspace{0.4cm}\vspace{0.25cm}
-}
-
-\setbeamercolor{normal text}{fg=Texte,bg=Fond}
-\setbeamercolor{frametitle}{fg=Marine,bg=Fond}
-\setbeamerfont{frametitle}{series=\bfseries,size=\Large}
-
-\setbeamercolor{structure}{fg=Violet}
-\setbeamertemplate{itemize item}
-{\color{Violet}\small$\blacktriangleright$}
-
-\setbeamercolor{block title}{fg=white,bg=Marine}
-\setbeamercolor{block body}{fg=Texte,bg=Gris}
-
-\newcommand{\motcle}[1]{\textcolor{Violet}{\textbf{#1}}}
-
-\tikzset{
-	bloc/.style={
-		rectangle,
-		rounded corners=3pt,
-		draw=Violet,
-		fill=white,
-		thick,
-		minimum height=0.9cm,
-		text width=2.2cm,
-		align=center,
-		font=\small
-	},
-	fleche/.style={
-		-{Latex[length=2.5mm]},
-		thick,
-		color=Violet
-	},
-	etape/.style={
-		circle,
-		fill=Violet,
-		text=white,
-		minimum size=7mm,
-		font=\bfseries
-	}
-}
+\title{Capacités et limites des LLM}
+\author{TABIK Mouad}
+\date{}
 
 \begin{document}
-	
-	%==================== DIAPOSITIVE 1 ====================
-	\begin{frame}{Les capacités des LLM}
-		
-		\centering
-		\vspace{0.2cm}
-		
-		\begin{tikzpicture}
-			
-			\node[
-			circle,
-			draw=Marine,
-			fill=Marine,
-			text=white,
-			minimum size=2.1cm,
-			align=center,
-			font=\bfseries
-			] (centre) at (0,0) {
-				Capacités\\des LLM
-			};
-			
-			\node[bloc, text width=2.7cm] (a) at (-4.3,1.5) {
-				\textbf{Rédaction}\\
-				Textes, e-mails, rapports
-			};
-			
-			\node[bloc, text width=2.7cm] (b) at (4.3,1.5) {
-				\textbf{Synthèse}\\
-				Résumé de documents
-			};
-			
-			\node[bloc, text width=2.7cm] (c) at (-4.3,0) {
-				\textbf{Traduction}\\
-				Entre plusieurs langues
-			};
-			
-			\node[bloc, text width=2.7cm] (d) at (4.3,0) {
-				\textbf{Programmation}\\
-				Générer et corriger du code
-			};
-			
-			\node[bloc, text width=2.7cm] (e) at (-4.3,-1.5) {
-				\textbf{Assistance}\\
-				Explication, apprentissage
-			};
-			
-			\node[bloc, text width=2.7cm] (f) at (4.3,-1.5) {
-				\textbf{Multimodalité}\\
-				Images, tableaux, PDF
-			};
-			
-			\draw[fleche] (centre) -- (a.east);
-			\draw[fleche] (centre) -- (b.west);
-			\draw[fleche] (centre) -- (c.east);
-			\draw[fleche] (centre) -- (d.west);
-			\draw[fleche] (centre) -- (e.east);
-			\draw[fleche] (centre) -- (f.west);
-			
-		\end{tikzpicture}
-		
-		\vspace{0.3cm}
-		
-		\begin{block}{Polyvalence}
-			Un seul modèle peut réaliser des centaines de tâches linguistiques
-			différentes, sans programmation spécifique.
-		\end{block}
-		
-	\end{frame}
-	
-	%==================== DIAPOSITIVE 2 ====================
-	\begin{frame}{D'où viennent ces capacités ?}
-		
-		\centering
-		\vspace{0.3cm}
-		
-		\begin{tikzpicture}
-			
-			\node[bloc, text width=2.8cm, minimum height=1.6cm]
-			(p1) at (-3.7,0.4) {
-				\textbf{\textcolor{Marine}{Données massives}}\\[0.15cm]
-				Livres, articles, sites web et code
-			};
-			
-			\node[bloc, text width=2.8cm, minimum height=1.6cm]
-			(p2) at (0,0.4) {
-				\textbf{\textcolor{Marine}{Transformers}}\\[0.15cm]
-				Le mécanisme d'attention relie chaque mot au contexte
-			};
-			
-			\node[bloc, text width=2.8cm, minimum height=1.6cm]
-			(p3) at (3.7,0.4) {
-				\textbf{\textcolor{Marine}{Ajustement humain}}\\[0.15cm]
-				Réponses plus utiles et plus sûres (RLHF)
-			};
-			
-			\draw[fleche] (p1.east) -- (p2.west);
-			\draw[fleche] (p2.east) -- (p3.west);
-			
-			\node[
-			rectangle,
-			rounded corners=5pt,
-			fill=Marine,
-			text=white,
-			minimum width=8.7cm,
-			minimum height=0.7cm,
-			align=center,
-			font=\small\bfseries
-			] at (0,-1.2) {
-				Principe : prédire le token le plus probable selon le contexte
-			};
-			
-		\end{tikzpicture}
-		
-	\end{frame}
-	
-	%==================== DIAPOSITIVE 3 ====================
-	\begin{frame}{Limite 1 : les hallucinations}
-		
-		\begin{columns}[T]
-			
-			\column{0.52\textwidth}
-			
-			\begin{itemize}
-				\item Le modèle peut \motcle{inventer} des faits,
-				des chiffres ou des références.
-				\vspace{0.2cm}
-				\item Il répond avec \motcle{assurance},
-				même lorsqu'il se trompe.
-				\vspace{0.2cm}
-				\item Cause : il produit un texte \motcle{plausible},
-				pas forcément \motcle{vrai}.
-			\end{itemize}
-			
-			\column{0.44\textwidth}
-			
-			\begin{block}{Exemple}
-				On demande une bibliographie : le LLM peut citer
-				un article \textbf{qui n'existe pas}, avec un titre
-				et des auteurs crédibles.
-			\end{block}
-			
-		\end{columns}
-		
-		\vspace{0.5cm}
-		
-		\begin{center}
-			\textbf{\color{Marine}À retenir :}
-			une réponse fluide n'est pas forcément une réponse exacte.
-		\end{center}
-		
-	\end{frame}
-	
-	%==================== DIAPOSITIVE 4 ====================
-	\begin{frame}{Limite 2 : connaissances figées et biais}
-		
-		\begin{columns}[T]
-			
-			\column{0.48\textwidth}
-			
-			\begin{block}{Connaissances figées}
-				\begin{itemize}
-					\item Les données d'entraînement s'arrêtent
-					à une \motcle{date de coupure}.
-					\item Sans accès à Internet, le modèle
-					ignore l'actualité récente.
-				\end{itemize}
-			\end{block}
-			
-			\column{0.48\textwidth}
-			
-			\begin{block}{Biais}
-				\begin{itemize}
-					\item Le modèle reproduit les \motcle{stéréotypes}
-					présents dans ses données.
-					\item Certaines langues et cultures sont
-					moins bien représentées.
-				\end{itemize}
-			\end{block}
-			
-		\end{columns}
-		
-	\end{frame}
-	
-	%==================== DIAPOSITIVE 5 ====================
-	\begin{frame}{Limite 3 : autres contraintes}
-		
-		\centering
-		\vspace{0.3cm}
-		
-		\begin{tikzpicture}
-			
-			\node[bloc, text width=2.5cm, minimum height=1.5cm]
-			(a) at (-4.5,0.8) {
-				\textbf{Calcul et logique}\\
-				Erreurs sur des raisonnements longs
-			};
-			
-			\node[bloc, text width=2.5cm, minimum height=1.5cm]
-			(b) at (-1.5,0.8) {
-				\textbf{Contexte limité}\\
-				Quantité de texte traitée à la fois
-			};
-			
-			\node[bloc, text width=2.5cm, minimum height=1.5cm]
-			(c) at (1.5,0.8) {
-				\textbf{Confidentialité}\\
-				Risque pour les données personnelles
-			};
-			
-			\node[bloc, text width=2.5cm, minimum height=1.5cm]
-			(d) at (4.5,0.8) {
-				\textbf{Coût énergétique}\\
-				Entraînement et usage coûteux
-			};
-			
-			\node[
-			rectangle,
-			rounded corners=4pt,
-			fill=Marine,
-			text=white,
-			minimum width=8.5cm,
-			minimum height=0.65cm,
-			font=\small\bfseries,
-			align=center
-			] at (0,-0.75) {
-				Pas de compréhension réelle ni d'expérience du monde
-			};
-			
-		\end{tikzpicture}
-		
-	\end{frame}
-	
-	%==================== DIAPOSITIVE 6 ====================
-	\begin{frame}{Capacités et limites : synthèse}
-		
-		\centering
-		\vspace{0.25cm}
-		
-		{\small
-			\renewcommand{\arraystretch}{1.6}
-			
-			\begin{tabular}{
-					|>{\centering\arraybackslash}m{4.2cm}
-					|>{\centering\arraybackslash}m{4.2cm}|
-				}
-				
-				\hline
-				\rowcolor{Marine}
-				\color{white}\textbf{Capacités}
-				&
-				\color{white}\textbf{Limites}
-				\\
-				\hline
-				
-				Rapidité et productivité & Hallucinations \\
-				\hline
-				Polyvalence des tâches & Connaissances figées \\
-				\hline
-				Multilingue & Biais \\
-				\hline
-				Aide à l'apprentissage & Erreurs de raisonnement \\
-				\hline
-				Génération de code & Risques pour la vie privée \\
-				\hline
-				
-			\end{tabular}
-		}
-		
-	\end{frame}
-	
-	%==================== DIAPOSITIVE 7 ====================
-	\begin{frame}{Bonnes pratiques d'utilisation}
-		
-		\begin{itemize}
-			\item \motcle{Vérifier} les informations importantes
-			dans des sources fiables.
-			\vspace{0.15cm}
-			\item \motcle{Formuler des prompts précis} :
-			contexte, rôle et contraintes.
-			\vspace{0.15cm}
-			\item \motcle{Ne jamais partager} de données
-			personnelles ou confidentielles.
-			\vspace{0.15cm}
-			\item \motcle{Garder un esprit critique} :
-			le LLM est un assistant, pas une autorité.
-		\end{itemize}
-		
-		\vspace{0.4cm}
-		
-		\begin{block}{Conclusion de la partie}
-			Les LLM sont des outils puissants, mais leurs réponses
-			doivent toujours être vérifiées par l'humain.
-		\end{block}
-		
-	\end{frame}
-	
-\end{document}
 
+\begin{frame}
+	\titlepage
+\end{frame}
+
+\begin{frame}{Plan}
+	\tableofcontents
+\end{frame}
+
+%==================== SECTION 1 ====================
+\section{Les capacités des LLM}
+
+\begin{frame}{Les capacités des LLM}
+	\begin{columns}
+		\column{0.48\textwidth}
+		\begin{itemize}
+			\item Rédaction : textes, e-mails, rapports
+			\item Synthèse : résumé de documents
+			\item Traduction entre plusieurs langues
+		\end{itemize}
+		\column{0.48\textwidth}
+		\begin{itemize}
+			\item Programmation : générer et corriger du code
+			\item Assistance : explication, apprentissage
+			\item Multimodalité : images, tableaux, PDF
+		\end{itemize}
+	\end{columns}
+
+	\vspace{0.5cm}
+
+	\begin{block}{Polyvalence}
+		Un seul modèle peut réaliser des centaines de tâches
+		linguistiques différentes, sans programmation spécifique.
+	\end{block}
+\end{frame}
+
+\begin{frame}{D'où viennent ces capacités ?}
+	\begin{enumerate}
+		\item<1-> Données massives : livres, articles, sites web et code
+		\item<2-> Transformers : le mécanisme d'attention relie chaque
+		mot au contexte
+		\item<3-> Ajustement humain : réponses plus utiles et plus sûres
+		(RLHF)
+	\end{enumerate}
+
+	\pause
+	\pause
+	\pause
+
+	\begin{block}{Principe}
+		Le modèle prédit le token le plus probable selon le contexte.
+	\end{block}
+\end{frame}
+
+%==================== SECTION 2 ====================
+\section{Les limites des LLM}
+
+\begin{frame}{Limite 1 : les hallucinations}
+	\begin{columns}
+		\column{0.52\textwidth}
+		\begin{itemize}
+			\item Le modèle peut inventer des faits, des chiffres
+			ou des références.
+			\item Il répond avec assurance, même lorsqu'il se trompe.
+			\item Cause : il produit un texte plausible,
+			pas forcément vrai.
+		\end{itemize}
+		\column{0.44\textwidth}
+		\begin{exampleblock}{Exemple}
+			On demande une bibliographie : le LLM peut citer un article
+			qui n'existe pas, avec un titre et des auteurs crédibles.
+		\end{exampleblock}
+	\end{columns}
+
+	\vspace{0.4cm}
+
+	\begin{block}{À retenir}
+		Une réponse fluide n'est pas forcément une réponse exacte.
+	\end{block}
+\end{frame}
+
+\begin{frame}{Limite 2 : connaissances figées et biais}
+	\begin{columns}
+		\column{0.48\textwidth}
+		\begin{block}{Connaissances figées}
+			\begin{itemize}
+				\item Les données d'entraînement s'arrêtent
+				à une date de coupure.
+				\item Sans accès à Internet, le modèle ignore
+				l'actualité récente.
+			\end{itemize}
+		\end{block}
+		\column{0.48\textwidth}
+		\begin{block}{Biais}
+			\begin{itemize}
+				\item Le modèle reproduit les stéréotypes
+				présents dans ses données.
+				\item Certaines langues et cultures sont
+				moins bien représentées.
+			\end{itemize}
+		\end{block}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{Limite 3 : autres contraintes}
+	\begin{itemize}
+		\item Calcul et logique : erreurs sur des raisonnements longs
+		\pause
+		\item Contexte limité : quantité de texte traitée à la fois
+		\pause
+		\item Confidentialité : risque pour les données personnelles
+		\pause
+		\item Coût énergétique : entraînement et usage coûteux
+	\end{itemize}
+
+	\pause
+
+	\begin{block}{Attention}
+		Pas de compréhension réelle ni d'expérience du monde.
+	\end{block}
+\end{frame}
+
+%==================== SECTION 3 ====================
+\section{Synthèse}
+
+\begin{frame}{Capacités et limites : synthèse}
+	\begin{columns}
+		\column{0.48\textwidth}
+		\begin{block}{Capacités}
+			\begin{itemize}
+				\item Rapidité et productivité
+				\item Polyvalence des tâches
+				\item Multilingue
+				\item Aide à l'apprentissage
+				\item Génération de code
+			\end{itemize}
+		\end{block}
+		\column{0.48\textwidth}
+		\begin{block}{Limites}
+			\begin{itemize}
+				\item Hallucinations
+				\item Connaissances figées
+				\item Biais
+				\item Erreurs de raisonnement
+				\item Risques pour la vie privée
+			\end{itemize}
+		\end{block}
+	\end{columns}
+\end{frame}
+
+\begin{frame}{Bonnes pratiques d'utilisation}
+	\begin{enumerate}
+		\item Vérifier les informations importantes dans des sources fiables.
+		\item Formuler des prompts précis : contexte, rôle et contraintes.
+		\item Ne jamais partager de données personnelles ou confidentielles.
+		\item Garder un esprit critique : le LLM est un assistant,
+		pas une autorité.
+	\end{enumerate}
+
+	\vspace{0.4cm}
+
+	\begin{exampleblock}{Conclusion de la partie}
+		Les LLM sont des outils puissants, mais leurs réponses
+		doivent toujours être vérifiées par l'humain.
+	\end{exampleblock}
+\end{frame}
+
+\end{document}
