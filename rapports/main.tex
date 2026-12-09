@@ -1,6 +1,5 @@
 \documentclass[12pt,a4paper]{article}
 
-%==================== PACKAGES ====================
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -17,7 +16,6 @@
 \usepackage{hyperref}
 \usepackage{csquotes}
 
-%==================== MISE EN PAGE ====================
 
 \geometry{
 	a4paper,
@@ -31,7 +29,7 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{3pt}
 
-%==================== COULEURS ====================
+
 
 \definecolor{BleuPrincipal}{RGB}{20,65,115}
 \definecolor{BleuSecondaire}{RGB}{40,95,150}
@@ -47,7 +45,6 @@
 {\thesubsection}{1em}{}
 
 
-%==================== EN-TETE ET PIED DE PAGE ====================
 
 \pagestyle{fancy}
 \fancyhf{}
@@ -61,7 +58,7 @@
 
 \fancyfoot[C]{\small\thepage}
 
-%==================== HYPERREF ====================
+
 
 \hypersetup{
 	colorlinks=true,
@@ -72,7 +69,7 @@
 	pdfauthor={Rapport scientifique}
 }
 
-%==================== TITRE DU SOMMAIRE ====================
+
 
 \newcommand{\TitreSommaire}{%
 	\begin{center}
@@ -98,7 +95,7 @@
 	\end{center}
 }
 
-%==================== STYLE DES CHAPITRES ====================
+
 
 \newcommand{\TitreChapitre}[2]{%
 	\par\vspace{0.45cm}
@@ -109,7 +106,7 @@
 	\par\vspace{0.12cm}
 }
 
-%==================== STYLE DES SOUS-TITRES ====================
+
 
 \newcommand{\TitreSous}[2]{%
 	\par
@@ -128,7 +125,7 @@
 \renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
 \renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
 
-%==================== DEBUT DU DOCUMENT ====================
+
 \setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{3}
 
@@ -137,11 +134,6 @@
 \renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
 \begin{document}
 	
-	%==================================================
-	%                 PAGE DE GARDE
-	%==================================================
-	
-	% Configuration spéciale de la page de garde
 	
 	\newgeometry{
 		a4paper,
@@ -157,7 +149,6 @@
 		
 		\begin{center}
 			
-			%==================== LOGO ECOLE ====================
 			
 			\vspace*{-1.8cm}
 			
@@ -166,7 +157,7 @@
 			keepaspectratio
 			]{IMAGE.00.png}
 			
-			%==================== TITLE ====================
+			
 			
 			\vspace{1.3cm}
 			
@@ -178,7 +169,7 @@
 			{\LARGE\bfseries\color{BleuPrincipal}
 				Les modèles de langage de grande taille (LLM)}
 			
-			%==================== INFORMATION ====================
+			
 			
 			\vspace{3.5cm}
 			
@@ -186,7 +177,7 @@
 				
 				\begin{flushleft}
 					
-					%==================== MODULE ====================
+					
 					
 					{\large\bfseries\color{BleuPrincipal}
 						Module :}
@@ -201,7 +192,7 @@
 					
 					\vspace{0.8cm}
 					
-					%==================== REALISE PAR ====================
+					
 					
 					{\large\bfseries\color{BleuPrincipal}
 						Réalisé par :}
@@ -224,7 +215,6 @@
 					
 					\vspace{0.8cm}
 					
-					%==================== ENCADRE PAR ====================
 					
 					{\large\bfseries\color{BleuPrincipal}
 						Encadré par :}
@@ -244,13 +234,11 @@
 		
 	\end{titlepage}
 	
-	% Retour à la mise en page normale du rapport
+	
 	
 	\restoregeometry
 	
-	%==================================================
-	%                    SOMMAIRE
-	%==================================================
+
 	
    
     	
@@ -260,32 +248,24 @@
     	
  
 	
-	%==================================================
-	% FIN DU SOMMAIRE
-	%==================================================
-	\newpage 
-		\begin{center}
-			{\Large\bfseries\color{BleuPrincipal}
-				introduction Générale}
-		\end{center}
-	
-	Le traitement automatique du langage naturel (TALN), connu sous l'appellation anglaise Natural Language Processing (NLP), constitue un domaine de recherche visant à permettre aux systèmes informatiques de traiter, d'analyser et d'interpréter le langage humain. Avec l'augmentation considérable des données textuelles et la diversification des besoins liés à leur exploitation, le développement de systèmes capables de traiter efficacement le langage est devenu un enjeu majeur.
-	
-	Cependant, le langage humain présente une complexité particulière, caractérisée notamment par l'ambiguïté des expressions, la diversité des structures linguistiques et la dépendance du sens au contexte. Les approches traditionnelles, fondées principalement sur des règles prédéfinies ou sur des modèles spécialisés dans des tâches particulières, ont montré certaines limites face à cette complexité. Par ailleurs, la nécessité de développer des systèmes capables de prendre en charge plusieurs tâches linguistiques, tout en exploitant de grandes quantités de données, a progressivement orienté les recherches vers des architectures plus performantes et plus polyvalentes.
-	
-	Dans ce contexte, les progrès réalisés dans l'apprentissage profond (*Deep Learning*) et l'apparition de l'architecture Transformer (Vaswani et al., 2017) ont ouvert de nouvelles perspectives pour le traitement du langage naturel. Ces avancées ont notamment favorisé le développement de modèles pré-entraînés sur de vastes corpus textuels, conduisant progressivement à l'émergence des grands modèles de langage, désignés par l'expression anglaise *Large Language Models (LLM)* (Zhao et al., 2023).
-	
-	%========================================
-	% PARTIE II : DEFINITION
-	%========================================
+
 	\newpage
-	\begin{center}
-		{\Large\bfseries\color{BleuPrincipal}
-			Chapitre 1 :Qu'est-ce qu'un LLM et comment fonctionne-t-il ? }
-	\end{center}
-	\section{Définition et caractéristisques}
+
 	
-	\subsection{Définition générale}
+
+	
+	\section{\textcolor{blue}{Introduction générale}}
+	
+Le traitement automatique du langage naturel (TALN), connu sous l'appellation anglaise Natural Language Processing (NLP), constitue un domaine de recherche visant à permettre aux systèmes informatiques de traiter, d'analyser et d'interpréter le langage humain. Avec l'augmentation considérable des données textuelles et la diversification des besoins liés à leur exploitation, le développement de systèmes capables de traiter efficacement le langage est devenu un enjeu majeur.
+
+Cependant, le langage humain présente une complexité particulière, caractérisée notamment par l'ambiguïté des expressions, la diversité des structures linguistiques et la dépendance du sens au contexte. Les approches traditionnelles, fondées principalement sur des règles prédéfinies ou sur des modèles spécialisés dans des tâches particulières, ont montré certaines limites face à cette complexité. Par ailleurs, la nécessité de développer des systèmes capables de prendre en charge plusieurs tâches linguistiques, tout en exploitant de grandes quantités de données, a progressivement orienté les recherches vers des architectures plus performantes et plus polyvalentes.
+
+Dans ce contexte, les progrès réalisés dans l'apprentissage profond (*Deep Learning*) et l'apparition de l'architecture Transformer (Vaswani et al., 2017) ont ouvert de nouvelles perspectives pour le traitement du langage naturel. Ces avancées ont notamment favorisé le développement de modèles pré-entraînés sur de vastes corpus textuels, conduisant progressivement à l'émergence des grands modèles de langage, désignés par l'expression anglaise *Large Language Models (LLM)* (Zhao et al., 2023).
+	
+	
+	\section{\textcolor{blue}{Définition et caractéristiques des LLM}}
+	
+	\subsection{\textcolor{blue}{Définition générale}}
 	
 	Les grands modèles de langage, ou
 	\textit{Large Language Models (LLM)}, représentent
@@ -311,7 +291,7 @@
 	pour plusieurs modèles de langage contemporains.
 	
 	
-	\subsection{Principe général de fonctionnement}
+	\subsection{\textcolor{blue}{Principe général de fonctionnement}}
 	
 	Le fonctionnement fondamental d'un LLM repose
 	sur la modélisation probabiliste du langage.
@@ -356,7 +336,7 @@
 	pendant l'entraînement et des informations
 	disponibles dans le contexte de la requête.
 	
-	\subsection{Les données d'entraînement}
+	\subsection{\textcolor{blue}{Les données d'entraînement}}
 	
 	Les performances d'un grand modèle de langage
 	dépendent notamment de la quantité, de la diversité
@@ -390,11 +370,7 @@
 	dans les capacités finales du modèle
 	(Peykani et al., 2025).
 	
-	%========================================
-	% PARTIE III : FONCTIONNALITES
-	%========================================
-	
-	\section{Principales fonctionnalités des LLM}
+	\section{\textcolor{blue}{Principales fonctionnalités des LLM}}
 	
 	Les grands modèles de langage disposent de
 	plusieurs capacités qui leur permettent d'intervenir
@@ -406,7 +382,7 @@
 	du langage (\textit{Language Generation}) et
 	le raisonnement complexe (\textit{Complex Reasoning}).
 	
-	\subsection{Exploitation des connaissances}
+	\subsection{\textcolor{blue}{Exploitation des connaissances}}
 	
 	L'exploitation des connaissances constitue l'une
 	des principales fonctionnalités des LLM. Elle
@@ -436,7 +412,7 @@
 	et des éventuels outils externes auxquels il peut
 	être connecté.
 	
-	\subsection{Génération du langage naturel}
+	\subsection{\textcolor{blue}{Génération du langage naturel}}
 	
 	La génération du langage représente une autre
 	fonctionnalité fondamentale des LLM. Elle consiste
@@ -447,7 +423,7 @@
 	Cette fonctionnalité peut être exploitée dans
 	plusieurs opérations :
 	
-	\begin{itemize}[leftmargin=1cm,itemsep=5pt]
+	\begin{itemize}
 		
 		\item \textbf{Génération de texte :}
 		production de paragraphes, d'articles, de rapports
@@ -487,7 +463,7 @@
 	leur utilisation dans la traduction, le résumé
 	et la reformulation.
 	
-	\subsection{Raisonnement complexe}
+	\subsection{\textcolor{blue}{Raisonnement complexe}}
 	
 	Les LLM peuvent également être utilisés pour
 	traiter des tâches nécessitant plusieurs étapes
@@ -516,7 +492,7 @@
 	nécessaire, particulièrement dans les domaines
 	exigeant une grande précision.
 	
-	\subsection{Assistance à la programmation}
+	\subsection{\textcolor{blue}{Assistance à la programmation}}
 	
 	L'assistance à la programmation constitue une
 	application importante des modèles de langage.
@@ -547,7 +523,7 @@
 	avant toute utilisation dans un environnement
 	informatique réel.
 	
-	\subsection{Applications dans différents domaines}
+	\subsection{\textcolor{blue}{Applications dans différents domaines}}
 	
 	Les fonctionnalités des LLM permettent leur
 	intégration dans plusieurs secteurs d'activité.
@@ -583,6 +559,9 @@
 	possibles des grands modèles de langage et
 	leur capacité à intervenir dans des contextes
 	variés (Kumar, 2024 ; Shahab et al., 2024).
+	
+
+
 	\newpage
 	
 	\begin{center}
@@ -757,7 +736,6 @@
 	l'information, améliorer la productivité et stimuler
 	la créativité.
 	
-	% ================= 1. ETUDES =================
 	
 	\subsection{Applications dans les études}
 	
@@ -805,7 +783,7 @@
 	de résumer son cours et de générer des questions
 	pour tester ses connaissances.
 	
-	% ================= 2. TRAVAIL =================
+	
 	
 	\subsection{Applications dans le travail}
 	
@@ -893,7 +871,7 @@
 	une description adaptée à une publication sur les réseaux
 	sociaux.
 	
-	% ================= 4. VIE QUOTIDIENNE =================
+	
 	
 	\subsection{Applications dans la vie quotidienne}
 	
@@ -938,7 +916,6 @@
 	de proposer des activités selon son budget et de traduire
 	des expressions utiles dans la langue du pays visité.
 	
-	% ================= 5. TABLEAU RECAPITULATIF =================
 	
 	\subsection{Synthèse des principales applications}
 	
@@ -992,7 +969,7 @@
 		
 	\end{table}
 	
-	% ================= 6. CONCLUSION =================
+	
 	
 	
 	\section{Applications des Large Language Models}
@@ -1009,7 +986,6 @@
 	l'information, améliorer la productivité et stimuler
 	la créativité.
 	
-	% ================= 1. ETUDES =================
 	
 	\subsection{Applications dans les études}
 	
@@ -1057,7 +1033,6 @@
 	de résumer son cours et de générer des questions
 	pour tester ses connaissances.
 	
-	% ================= 2. TRAVAIL =================
 	
 	\subsection{Applications dans le travail}
 	
@@ -1099,7 +1074,7 @@
 	un e-mail professionnel, résumer une réunion à partir
 	de ses notes et préparer un rapport destiné à son équipe.
 	
-	% ================= 3. CREATION =================
+	
 	
 	\subsection{Applications dans la création}
 	
@@ -1145,7 +1120,6 @@
 	une description adaptée à une publication sur les réseaux
 	sociaux.
 	
-	% ================= 4. VIE QUOTIDIENNE =================
 	
 	\subsection{Applications dans la vie quotidienne}
 	
@@ -1190,7 +1164,7 @@
 	de proposer des activités selon son budget et de traduire
 	des expressions utiles dans la langue du pays visité.
 	
-	% ================= 5. TABLEAU RECAPITULATIF =================
+	
 	
 	\subsection{Synthèse des principales applications}
 	
@@ -1244,7 +1218,6 @@
 		
 	\end{table}
 	
-	% ================= 6. CONCLUSION =================
 	
 	\newpage 
 	\begin{center}
