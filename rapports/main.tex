@@ -562,162 +562,107 @@ Dans ce contexte, les progrès réalisés dans l'apprentissage profond (*Deep Le
 	
 
 
-	\newpage
+		\section{Les capacités des LLM}
 	
-	\begin{center}
-		{\Large\bfseries\color{BleuPrincipal}
-			Chapitre 2 : Capacités et limites des LLM}
-	\end{center}
+	Les LLM disposent de plusieurs capacités principales :
 	
-	\section{Les capacités des LLM}
-	
-	\subsection{La compréhension et la génération du langage}
-	
-	Un LLM peut interpréter une consigne formulée librement, identifier
-	l'intention de l'utilisateur et produire une réponse adaptée au ton,
-	au niveau de langue et au format demandés. Cette capacité s'étend à de nombreuses langues, avec une
-	qualité toutefois plus élevée pour les langues fortement représentées
-	dans les données d'entraînement.
-	
-	\subsection{L'apprentissage en contexte et la polyvalence}
-	
-	Il suffit souvent de fournir quelques exemples dans la consigne pour
-	que le modèle reproduise le format ou le raisonnement attendu, sans
-	modification de ses paramètres : c'est l'apprentissage en contexte
-	(\textit{in-context learning}). Un même modèle peut donc classer des
-	avis, extraire des informations, générer un questionnaire ou proposer
-	un plan de rapport. La qualité du résultat dépend alors fortement de
-	la précision de la consigne, d'où l'importance du
-	\textit{prompt engineering}.
-	
-	\subsection{Le raisonnement, la programmation et la multimodalité}
-	
-	Les LLM récents savent décomposer un problème en étapes successives,
-	ce qui améliore leurs résultats sur des exercices logiques ou
-	arithmétiques simples. En informatique, ils peuvent générer, expliquer
-	ou corriger du code. Enfin, de nombreux modèles sont devenus
-	multimodaux : ils analysent des images, des tableaux ou des documents
-	PDF.
-	
-	\subsection{L'origine de ces capacités}
+	\begin{itemize}
+		\item La compréhension et la génération du langage : un LLM peut
+		interpréter une consigne formulée librement, identifier l'intention
+		de l'utilisateur et produire une réponse adaptée au ton, au niveau de
+		langue et au format demandés. Cette capacité s'étend à de nombreuses
+		langues, avec une qualité plus élevée pour les langues fortement
+		représentées dans les données d'entraînement.
+		\item L'apprentissage en contexte et la polyvalence : il suffit souvent
+		de fournir quelques exemples dans la consigne pour que le modèle
+		reproduise le format ou le raisonnement attendu, sans modification de
+		ses paramètres. Un même modèle peut donc classer des avis, extraire des
+		informations, générer un questionnaire ou proposer un plan de rapport.
+		La qualité du résultat dépend alors fortement de la précision de la
+		consigne, d'où l'importance du prompt engineering.
+		\item Le raisonnement, la programmation et la multimodalité : les LLM
+		récents savent décomposer un problème en étapes successives. En
+		informatique, ils peuvent générer, expliquer ou corriger du code. De
+		nombreux modèles sont aussi multimodaux : ils analysent des images,
+		des tableaux ou des documents PDF.
+	\end{itemize}
 	
 	Ces performances reposent sur trois facteurs principaux :
-	\textbf{l'échelle} des données et du nombre de paramètres,
-	\textbf{l'architecture Transformer}, dont le mécanisme d'attention
-	relie chaque mot à son contexte, et \textbf{l'ajustement par retour
-		humain} (RLHF), qui rend les réponses plus utiles et mieux alignées
-	sur les consignes.
 	
-	\newpage
+	\begin{enumerate}
+		\item L'échelle des données et du nombre de paramètres.
+		\item L'architecture Transformer, dont le mécanisme d'attention relie
+		chaque mot à son contexte.
+		\item L'ajustement par retour humain (RLHF), qui rend les réponses plus
+		utiles et mieux alignées sur les consignes.
+	\end{enumerate}
 	
 	\section{Les limites techniques des LLM}
 	
-	\subsection{Les hallucinations}
-	
-	Une hallucination est un contenu présenté comme vrai alors qu'il est
-	faux ou invérifiable. Un LLM peut inventer une date, un chiffre ou une
-	référence bibliographique complète, avec des auteurs crédibles. Le
-	risque est accentué par le ton assuré des réponses, qui rend difficile
-	la distinction entre information fiable et information inventée.
-	Par exemple, à qui demande des sources sur un sujet précis, le
-	modèle peut proposer des articles dont le titre et les auteurs
-	semblent réels, mais qui n'ont jamais été publiés.
-	
-	\subsection{Des connaissances figées}
-	
-	Les connaissances d'un LLM s'arrêtent à la date de fin de ses données
-	d'entraînement. Sans accès à des outils de recherche, il ignore les
-	événements récents et peut présenter comme actuelle une information
-	devenue obsolète. Les erreurs et les lacunes des données se retrouvent
-	également dans ses réponses.
-	
-	\subsection{Les limites du raisonnement et du contexte}
-	
-	Les LLM restent fragiles face aux calculs longs et aux raisonnements
-	comportant de nombreuses étapes : une légère reformulation de l'énoncé
-	peut changer la réponse. Ils ne peuvent en outre traiter qu'une
-	quantité limitée de texte à la fois (la fenêtre de contexte), et
-	exploitent moins bien les informations placées au milieu d'un long
-	document.
-	
-	\newpage
+	\begin{itemize}
+		\item Les hallucinations : une hallucination est un contenu présenté
+		comme vrai alors qu'il est faux ou invérifiable. Un LLM peut inventer
+		une date, un chiffre ou une référence bibliographique complète, avec
+		des auteurs crédibles. Le risque est accentué par le ton assuré des
+		réponses. Par exemple, à qui demande des sources sur un sujet précis,
+		le modèle peut proposer des articles dont le titre et les auteurs
+		semblent réels, mais qui n'ont jamais été publiés.
+		\item Des connaissances figées : les connaissances d'un LLM s'arrêtent à
+		la date de fin de ses données d'entraînement. Sans accès à des outils
+		de recherche, il ignore les événements récents et peut présenter comme
+		actuelle une information devenue obsolète.
+		\item Les limites du raisonnement et du contexte : les LLM restent
+		fragiles face aux calculs longs et aux raisonnements comportant de
+		nombreuses étapes. Ils ne peuvent en outre traiter qu'une quantité
+		limitée de texte à la fois (la fenêtre de contexte).
+	\end{itemize}
 	
 	\section{Les limites éthiques, sociales et environnementales}
 	
-	Au-delà des aspects techniques, l'usage des LLM soulève des questions
-	qui concernent les utilisateurs, les organisations et la société dans
-	son ensemble.
-	
-	\subsection{Les biais}
-	
-	Les LLM apprennent à partir de textes produits par des humains et
-	reproduisent donc les stéréotypes qui y sont présents :
-	représentations genrées de certains métiers, préjugés culturels ou
-	domination de certaines langues et de certains points de vue. Ces
-	biais peuvent avoir des conséquences concrètes lorsque les modèles
-	servent à trier des candidatures ou à produire des contenus éducatifs.
-	
-	\subsection{La confidentialité des données}
-	
-	Les informations saisies dans un outil conversationnel peuvent être
-	conservées et, selon les conditions d'utilisation, servir à améliorer
-	le service. Partager des données personnelles, des documents internes
-	ou des informations confidentielles présente donc un risque réel.
-	En Europe, ces enjeux sont encadrés par le Règlement général sur la
-	protection des données (RGPD).
-	
-	\subsection{Le coût énergétique}
-	
-	L'entraînement d'un LLM mobilise d'importantes ressources de calcul
-	pendant de longues périodes, et son utilisation quotidienne par des
-	millions de personnes représente également un coût non négligeable.
-	Ces considérations encouragent la recherche de modèles plus efficaces
-	et un usage proportionné aux besoins réels.
-	
-	\subsection{L'absence de compréhension et de transparence}
-	
-	Un LLM ne possède ni conscience, ni intention, ni expérience du monde :
-	il manipule des représentations statistiques du langage. De plus, il
-	est difficile d'expliquer pourquoi il produit une réponse plutôt
-	qu'une autre, ce qui complique l'attribution des responsabilités en
-	cas d'erreur, notamment dans la santé, le droit ou l'éducation.
-	
-	\newpage
+	\begin{itemize}
+		\item Les biais : les LLM apprennent à partir de textes produits par
+		des humains et reproduisent donc les stéréotypes qui y sont présents,
+		par exemple des représentations genrées de certains métiers.
+		\item La confidentialité des données : les informations saisies dans
+		un outil conversationnel peuvent être conservées. Partager des données
+		personnelles ou confidentielles présente donc un risque réel. En
+		Europe, ces enjeux sont encadrés par le RGPD.
+		\item Le coût énergétique : l'entraînement d'un LLM et son utilisation
+		quotidienne par des millions de personnes mobilisent d'importantes
+		ressources de calcul.
+		\item L'absence de compréhension et de transparence : un LLM ne possède
+		ni conscience ni expérience du monde, et il est difficile d'expliquer
+		pourquoi il produit une réponse plutôt qu'une autre.
+	\end{itemize}
 	
 	\section{Synthèse et bonnes pratiques}
 	
-	\begin{center}
-		\renewcommand{\arraystretch}{1.4}
-		\begin{tabular}{|p{6.2cm}|p{6.2cm}|}
-			\hline
-			\textbf{\color{BleuPrincipal}Capacités} &
-			\textbf{\color{BleuPrincipal}Limites associées} \\
-			\hline
-			Textes fluides et adaptés au contexte &
-			Hallucinations présentées avec assurance \\
-			\hline
-			Large éventail de connaissances &
-			Connaissances figées \\
-			\hline
-			Polyvalence et apprentissage en contexte &
-			Dépendance à la formulation de la consigne \\
-			\hline
-			Raisonnement guidé et programmation &
-			Erreurs sur les calculs et raisonnements longs \\
-			\hline
-			Multilinguisme et multimodalité &
-			Biais et fenêtre de contexte limitée \\
-			\hline
-		\end{tabular}
-	\end{center}
+	Chaque capacité des LLM s'accompagne d'une limite :
 	
-	Pour un usage responsable, il convient de \textbf{vérifier} les faits
-	importants dans des sources fiables, de \textbf{formuler des consignes
-		précises} (contexte, rôle, contraintes), de \textbf{ne jamais partager}
-	de données sensibles et de \textbf{conserver un esprit critique} :
-	le LLM est un assistant, non une source d'autorité.
+	\begin{itemize}
+		\item Textes fluides et adaptés au contexte, mais hallucinations
+		présentées avec assurance.
+		\item Large éventail de connaissances, mais connaissances figées.
+		\item Polyvalence et apprentissage en contexte, mais dépendance à la
+		formulation de la consigne.
+		\item Raisonnement guidé et programmation, mais erreurs sur les calculs
+		et les raisonnements longs.
+		\item Multilinguisme et multimodalité, mais biais et fenêtre de
+		contexte limitée.
+	\end{itemize}
 	
-	\newpage 
+	Pour un usage responsable, il convient de :
+	
+	\begin{enumerate}
+		\item Vérifier les faits importants dans des sources fiables.
+		\item Formuler des consignes précises (contexte, rôle, contraintes).
+		\item Ne jamais partager de données sensibles.
+		\item Conserver un esprit critique : le LLM est un assistant, non une
+		source d'autorité.
+	\end{enumerate}
+	
+	
+\newpage 
 	\begin{center}
 		{\Large\bfseries\color{BleuPrincipal}
 			Chapitre 3 : Applications des LLM}
