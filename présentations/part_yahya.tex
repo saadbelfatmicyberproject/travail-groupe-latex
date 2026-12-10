@@ -1,25 +1,10 @@
 
-\documentclass[aspectratio=169,10pt]{beamer}
-
-%==================== PACKAGES ====================
-
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage[french]{babel}
+\documentclass{beamer}
 
 %==================== THEME ====================
 
 \usetheme{Madrid}
 \usecolortheme{dolphin}
-
-%==================== COULEURS ====================
-
-% Remplacer le rouge et le vert par des nuances de bleu
-\setbeamercolor{block title alerted}{bg=blue!70!black, fg=white}
-\setbeamercolor{block body alerted}{bg=blue!5, fg=black}
-
-\setbeamercolor{block title example}{bg=blue!70!black, fg=white}
-\setbeamercolor{block body example}{bg=blue!5, fg=black}
 
 %==================== INFORMATIONS ====================
 
@@ -46,31 +31,27 @@
 			Exemples : ChatGPT, Gemini et Claude.
 		\end{block}
 		
-		\begin{columns}[T]
+		\begin{columns}
 			
-			\begin{column}{0.48\textwidth}
-				
-				\begin{exampleblock}{Fonctionnement général}
-					\begin{itemize}
-						\item Données textuelles
-						\item Modèle LLM
-						\item Texte généré
-					\end{itemize}
-				\end{exampleblock}
-				
-			\end{column}
+			\column{0.48\textwidth}
 			
-			\begin{column}{0.48\textwidth}
-				
-				\begin{alertblock}{Applications dans les études}
-					\begin{itemize}
-						\item Explication des cours et résumé des documents
-						\item Rédaction et apprentissage des langues
-						\item Préparation aux examens et création de quiz
-					\end{itemize}
-				\end{alertblock}
-				
-			\end{column}
+			\begin{exampleblock}{Fonctionnement général}
+				\begin{itemize}
+					\item Données textuelles
+					\item Modèle LLM
+					\item Texte généré
+				\end{itemize}
+			\end{exampleblock}
+			
+			\column{0.48\textwidth}
+			
+			\begin{alertblock}{Applications dans les études}
+				\begin{itemize}
+					\item Explication des cours et résumé des documents
+					\item Rédaction et apprentissage des langues
+					\item Préparation aux examens et création de quiz
+				\end{itemize}
+			\end{alertblock}
 			
 		\end{columns}
 		
@@ -82,43 +63,39 @@
 	
 	\begin{frame}{Applications dans le monde professionnel}
 		
-		\begin{columns}[T]
+		\begin{columns}
 			
-			\begin{column}{0.48\textwidth}
-				
-				\begin{block}{Rédaction professionnelle}
-					\begin{itemize}
-						\item Rédaction d'e-mails
-						\item Préparation de rapports
-					\end{itemize}
-				\end{block}
-				
-				\begin{block}{Analyse de documents}
-					\begin{itemize}
-						\item Résumé de documents
-						\item Extraction d'informations
-					\end{itemize}
-				\end{block}
-				
-			\end{column}
+			\column{0.48\textwidth}
 			
-			\begin{column}{0.48\textwidth}
-				
-				\begin{block}{Programmation informatique}
-					\begin{itemize}
-						\item Génération de code
-						\item Détection et correction d'erreurs
-					\end{itemize}
-				\end{block}
-				
-				\begin{block}{Service client}
-					\begin{itemize}
-						\item Réponse aux questions
-						\item Assistance automatisée
-					\end{itemize}
-				\end{block}
-				
-			\end{column}
+			\begin{block}{Rédaction professionnelle}
+				\begin{itemize}
+					\item Rédaction d'e-mails
+					\item Préparation de rapports
+				\end{itemize}
+			\end{block}
+			
+			\begin{block}{Analyse de documents}
+				\begin{itemize}
+					\item Résumé de documents
+					\item Extraction d'informations
+				\end{itemize}
+			\end{block}
+			
+			\column{0.48\textwidth}
+			
+			\begin{block}{Programmation informatique}
+				\begin{itemize}
+					\item Génération de code
+					\item Détection et correction d'erreurs
+				\end{itemize}
+			\end{block}
+			
+			\begin{block}{Service client}
+				\begin{itemize}
+					\item Réponse aux questions
+					\item Assistance automatisée
+				\end{itemize}
+			\end{block}
 			
 		\end{columns}
 		
@@ -135,51 +112,47 @@
 	
 	\begin{frame}{Création et vie quotidienne}
 		
-		\begin{columns}[T]
+		\begin{columns}
 			
-			\begin{column}{0.48\textwidth}
-				
-				\begin{block}{Création de contenu}
-					\begin{itemize}
-						\item Rédaction d'articles et de contenus
-						\item Création d'histoires et de scénarios
-						\item Marketing et publicité
-						\item Proposition de nouvelles idées
-						\item Conception multimédia
-					\end{itemize}
-				\end{block}
-				
-				\begin{exampleblock}{Processus de création}
-					\begin{itemize}
-						\item Idée initiale
-						\item Assistance du LLM
-						\item Contenu final
-					\end{itemize}
-				\end{exampleblock}
-				
-			\end{column}
+			\column{0.48\textwidth}
 			
-			\begin{column}{0.48\textwidth}
-				
-				\begin{block}{Vie quotidienne}
-					\begin{itemize}
-						\item Recherche d'informations
-						\item Organisation personnelle
-						\item Recherche de recettes
-						\item Planification de voyages
-						\item Traduction et communication
-					\end{itemize}
-				\end{block}
-				
-				\begin{exampleblock}{Assistance quotidienne}
-					\begin{itemize}
-						\item Besoin de l'utilisateur
-						\item Réponse du LLM
-						\item Solution proposée
-					\end{itemize}
-				\end{exampleblock}
-				
-			\end{column}
+			\begin{block}{Création de contenu}
+				\begin{itemize}
+					\item Rédaction d'articles et de contenus
+					\item Création d'histoires et de scénarios
+					\item Marketing et publicité
+					\item Proposition de nouvelles idées
+					\item Conception multimédia
+				\end{itemize}
+			\end{block}
+			
+			\begin{exampleblock}{Processus de création}
+				\begin{itemize}
+					\item Idée initiale
+					\item Assistance du LLM
+					\item Contenu final
+				\end{itemize}
+			\end{exampleblock}
+			
+			\column{0.48\textwidth}
+			
+			\begin{block}{Vie quotidienne}
+				\begin{itemize}
+					\item Recherche d'informations
+					\item Organisation personnelle
+					\item Recherche de recettes
+					\item Planification de voyages
+					\item Traduction et communication
+				\end{itemize}
+			\end{block}
+			
+			\begin{exampleblock}{Assistance quotidienne}
+				\begin{itemize}
+					\item Besoin de l'utilisateur
+					\item Réponse du LLM
+					\item Solution proposée
+				\end{itemize}
+			\end{exampleblock}
 			
 		\end{columns}
 		
@@ -191,47 +164,43 @@
 	
 	\begin{frame}{Synthèse et principaux avantages}
 		
-		\begin{columns}[T]
+		\begin{columns}
 			
-			\begin{column}{0.48\textwidth}
-				
-				\begin{block}{Études}
-					\begin{itemize}
-						\item Résumé des cours
-						\item Explication des concepts
-						\item Préparation aux examens
-					\end{itemize}
-				\end{block}
-				
-				\begin{block}{Travail}
-					\begin{itemize}
-						\item Rédaction d'e-mails
-						\item Analyse de documents
-						\item Programmation
-					\end{itemize}
-				\end{block}
-				
-			\end{column}
+			\column{0.48\textwidth}
 			
-			\begin{column}{0.48\textwidth}
-				
-				\begin{block}{Création}
-					\begin{itemize}
-						\item Articles et scénarios
-						\item Marketing
-						\item Génération d'idées
-					\end{itemize}
-				\end{block}
-				
-				\begin{block}{Vie quotidienne}
-					\begin{itemize}
-						\item Organisation personnelle
-						\item Cuisine et traduction
-						\item Voyages
-					\end{itemize}
-				\end{block}
-				
-			\end{column}
+			\begin{block}{Études}
+				\begin{itemize}
+					\item Résumé des cours
+					\item Explication des concepts
+					\item Préparation aux examens
+				\end{itemize}
+			\end{block}
+			
+			\begin{block}{Travail}
+				\begin{itemize}
+					\item Rédaction d'e-mails
+					\item Analyse de documents
+					\item Programmation
+				\end{itemize}
+			\end{block}
+			
+			\column{0.48\textwidth}
+			
+			\begin{block}{Création}
+				\begin{itemize}
+					\item Articles et scénarios
+					\item Marketing
+					\item Génération d'idées
+				\end{itemize}
+			\end{block}
+			
+			\begin{block}{Vie quotidienne}
+				\begin{itemize}
+					\item Organisation personnelle
+					\item Cuisine et traduction
+					\item Voyages
+				\end{itemize}
+			\end{block}
 			
 		\end{columns}
 		
@@ -253,33 +222,29 @@
 	
 	\begin{frame}{Limites et conclusion}
 		
-		\begin{columns}[T]
+		\begin{columns}
 			
-			\begin{column}{0.48\textwidth}
-				
-				\begin{alertblock}{Limites des LLM}
-					\begin{itemize}
-						\item Informations parfois incorrectes
-						\item Risque de dépendance
-						\item Absence de jugement humain
-						\item Nécessité de vérifier les résultats
-					\end{itemize}
-				\end{alertblock}
-				
-			\end{column}
+			\column{0.48\textwidth}
 			
-			\begin{column}{0.48\textwidth}
-				
-				\begin{block}{Utilisation responsable}
-					\begin{itemize}
-						\item Vérifier les informations
-						\item Garder un esprit critique
-						\item Protéger les données personnelles
-						\item Utiliser les LLM comme assistants
-					\end{itemize}
-				\end{block}
-				
-			\end{column}
+			\begin{alertblock}{Limites des LLM}
+				\begin{itemize}
+					\item Informations parfois incorrectes
+					\item Risque de dépendance
+					\item Absence de jugement humain
+					\item Nécessité de vérifier les résultats
+				\end{itemize}
+			\end{alertblock}
+			
+			\column{0.48\textwidth}
+			
+			\begin{block}{Utilisation responsable}
+				\begin{itemize}
+					\item Vérifier les informations
+					\item Garder un esprit critique
+					\item Protéger les données personnelles
+					\item Utiliser les LLM comme assistants
+				\end{itemize}
+			\end{block}
 			
 		\end{columns}
 		
