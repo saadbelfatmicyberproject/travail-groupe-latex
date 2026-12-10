@@ -1,254 +1,128 @@
-\documentclass[12pt,a4paper]{article}
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage[french]{babel}
-\usepackage{newtxtext,newtxmath}
-\usepackage{geometry}
-\usepackage{xcolor}
-\usepackage{titlesec}
-\usepackage{setspace}
-\usepackage{microtype}
-\usepackage{enumitem}
-\usepackage{fancyhdr}
-\usepackage{hyperref}
-\usepackage{csquotes}
-\geometry{
-	a4paper,
-	left=2.7cm,
-	right=2.7cm,
-	top=2.5cm,
-	bottom=2.5cm
-}
+\documentclass{article}
 
-\onehalfspacing
-\setlength{\parindent}{0.7cm}
-\setlength{\parskip}{5pt}
-\definecolor{BleuPrincipal}{RGB}{20,65,115}
-\definecolor{BleuSecondaire}{RGB}{40,95,150}
-\definecolor{NoirTexte}{RGB}{25,25,25}
-\color{NoirTexte}
-
-\titleformat{\section}
-{\color{BleuPrincipal}\normalfont\Large\bfseries}
-{\thesection.}{0.6em}{}
-
-\titleformat{\subsection}
-{\color{BleuSecondaire}\normalfont\large\bfseries}
-{\thesubsection}{0.6em}{}
-
-\titleformat{\subsubsection}
-{\color{BleuSecondaire}\normalfont\normalsize\bfseries}
-{\thesubsubsection}{0.6em}{}
-
-\titlespacing*{\section}{0pt}{20pt}{10pt}
-\titlespacing*{\subsection}{0pt}{15pt}{7pt}
-\titlespacing*{\subsubsection}{0pt}{12pt}{5pt}
-
-\pagestyle{fancy}
-\fancyhf{}
-
-
-\fancyhead[R]{\small\textcolor{BleuPrincipal}
-	{Large Language Models}}
-
-\fancyfoot[C]{\thepage}
-
-\renewcommand{\headrulewidth}{0.4pt}
-\renewcommand{\footrulewidth}{0pt}
-
-
-\hypersetup{
-	colorlinks=true,
-	linkcolor=BleuPrincipal,
-	citecolor=BleuSecondaire,
-	urlcolor=BleuSecondaire,
-	pdftitle={Étude générale des Large Language Models},
-	pdfauthor={Rapport scientifique}
-}
 \begin{document}
 
-	\begin{center}
-		{\Large\bfseries\color{BleuPrincipal}
-			Chapitre 2 : Capacités et limites des LLM}
-	\end{center}
+Chapitre 2 : Capacités et limites des LLM
 
-	\section*{Introduction}
+\section{Introduction}
 
-	Les grands modèles de langage (\textit{Large Language Models}, LLM)
-	se sont imposés comme des outils capables de rédiger, de résumer,
-	de traduire, d'expliquer ou de produire du code informatique. Leur
-	polyvalence donne parfois l'impression qu'ils comprennent le langage
-	à la manière d'un être humain. Pourtant, un LLM fonctionne en
-	prédisant la suite de texte la plus probable à partir du contexte.
-	Ce principe explique à la fois ses performances remarquables et ses
-	faiblesses : il peut produire un texte fluide et convaincant sans
-	que son contenu soit exact ou impartial.
+Les grands modèles de langage (Large Language Models, LLM) se sont imposés
+comme des outils capables de rédiger, de résumer, de traduire, d'expliquer
+ou de produire du code informatique. Pourtant, un LLM fonctionne en
+prédisant la suite de texte la plus probable à partir du contexte. Ce
+principe explique à la fois ses performances remarquables et ses
+faiblesses : il peut produire un texte fluide et convaincant sans que son
+contenu soit exact ou impartial. Ce chapitre présente d'abord les
+capacités des LLM, puis leurs limites, avant de proposer une synthèse et
+des recommandations.
 
-	Ce chapitre présente d'abord les principales capacités des LLM et
-	leurs origines, puis analyse leurs limites techniques, éthiques et
-	environnementales, avant de proposer une synthèse et des
-	recommandations pour un usage responsable.
+\section{Les capacités des LLM}
 
-	\newpage
+Les LLM disposent de plusieurs capacités principales :
 
-	\section{Les capacités des LLM}
+\begin{itemize}
+	\item La compréhension et la génération du langage : un LLM peut
+	interpréter une consigne formulée librement, identifier l'intention
+	de l'utilisateur et produire une réponse adaptée au ton, au niveau de
+	langue et au format demandés. Cette capacité s'étend à de nombreuses
+	langues, avec une qualité plus élevée pour les langues fortement
+	représentées dans les données d'entraînement.
+	\item L'apprentissage en contexte et la polyvalence : il suffit souvent
+	de fournir quelques exemples dans la consigne pour que le modèle
+	reproduise le format ou le raisonnement attendu, sans modification de
+	ses paramètres. Un même modèle peut donc classer des avis, extraire des
+	informations, générer un questionnaire ou proposer un plan de rapport.
+	La qualité du résultat dépend alors fortement de la précision de la
+	consigne, d'où l'importance du prompt engineering.
+	\item Le raisonnement, la programmation et la multimodalité : les LLM
+	récents savent décomposer un problème en étapes successives. En
+	informatique, ils peuvent générer, expliquer ou corriger du code. De
+	nombreux modèles sont aussi multimodaux : ils analysent des images,
+	des tableaux ou des documents PDF.
+\end{itemize}
 
-	\subsection{La compréhension et la génération du langage}
+Ces performances reposent sur trois facteurs principaux :
 
-	Un LLM peut interpréter une consigne formulée librement, identifier
-	l'intention de l'utilisateur et produire une réponse adaptée au ton,
-	au niveau de langue et au format demandés. Cette capacité s'étend à de nombreuses langues, avec une
-	qualité toutefois plus élevée pour les langues fortement représentées
-	dans les données d'entraînement.
+\begin{enumerate}
+	\item L'échelle des données et du nombre de paramètres.
+	\item L'architecture Transformer, dont le mécanisme d'attention relie
+	chaque mot à son contexte.
+	\item L'ajustement par retour humain (RLHF), qui rend les réponses plus
+	utiles et mieux alignées sur les consignes.
+\end{enumerate}
 
-	\subsection{L'apprentissage en contexte et la polyvalence}
+\section{Les limites techniques des LLM}
 
-	Il suffit souvent de fournir quelques exemples dans la consigne pour
-	que le modèle reproduise le format ou le raisonnement attendu, sans
-	modification de ses paramètres : c'est l'apprentissage en contexte
-	(\textit{in-context learning}). Un même modèle peut donc classer des
-	avis, extraire des informations, générer un questionnaire ou proposer
-	un plan de rapport. La qualité du résultat dépend alors fortement de
-	la précision de la consigne, d'où l'importance du
-	\textit{prompt engineering}.
-
-	\subsection{Le raisonnement, la programmation et la multimodalité}
-
-	Les LLM récents savent décomposer un problème en étapes successives,
-	ce qui améliore leurs résultats sur des exercices logiques ou
-	arithmétiques simples. En informatique, ils peuvent générer, expliquer
-	ou corriger du code. Enfin, de nombreux modèles sont devenus
-	multimodaux : ils analysent des images, des tableaux ou des documents
-	PDF.
-
-	\subsection{L'origine de ces capacités}
-
-	Ces performances reposent sur trois facteurs principaux :
-	\textbf{l'échelle} des données et du nombre de paramètres,
-	\textbf{l'architecture Transformer}, dont le mécanisme d'attention
-	relie chaque mot à son contexte, et \textbf{l'ajustement par retour
-	humain} (RLHF), qui rend les réponses plus utiles et mieux alignées
-	sur les consignes.
-
-	\newpage
-
-	\section{Les limites techniques des LLM}
-
-	\subsection{Les hallucinations}
-
-	Une hallucination est un contenu présenté comme vrai alors qu'il est
-	faux ou invérifiable. Un LLM peut inventer une date, un chiffre ou une
-	référence bibliographique complète, avec des auteurs crédibles. Le
-	risque est accentué par le ton assuré des réponses, qui rend difficile
-	la distinction entre information fiable et information inventée.
-	Par exemple, à qui demande des sources sur un sujet précis, le
-	modèle peut proposer des articles dont le titre et les auteurs
+\begin{itemize}
+	\item Les hallucinations : une hallucination est un contenu présenté
+	comme vrai alors qu'il est faux ou invérifiable. Un LLM peut inventer
+	une date, un chiffre ou une référence bibliographique complète, avec
+	des auteurs crédibles. Le risque est accentué par le ton assuré des
+	réponses. Par exemple, à qui demande des sources sur un sujet précis,
+	le modèle peut proposer des articles dont le titre et les auteurs
 	semblent réels, mais qui n'ont jamais été publiés.
+	\item Des connaissances figées : les connaissances d'un LLM s'arrêtent à
+	la date de fin de ses données d'entraînement. Sans accès à des outils
+	de recherche, il ignore les événements récents et peut présenter comme
+	actuelle une information devenue obsolète.
+	\item Les limites du raisonnement et du contexte : les LLM restent
+	fragiles face aux calculs longs et aux raisonnements comportant de
+	nombreuses étapes. Ils ne peuvent en outre traiter qu'une quantité
+	limitée de texte à la fois (la fenêtre de contexte).
+\end{itemize}
 
-	\subsection{Des connaissances figées}
+\section{Les limites éthiques, sociales et environnementales}
 
-	Les connaissances d'un LLM s'arrêtent à la date de fin de ses données
-	d'entraînement. Sans accès à des outils de recherche, il ignore les
-	événements récents et peut présenter comme actuelle une information
-	devenue obsolète. Les erreurs et les lacunes des données se retrouvent
-	également dans ses réponses.
+\begin{itemize}
+	\item Les biais : les LLM apprennent à partir de textes produits par
+	des humains et reproduisent donc les stéréotypes qui y sont présents,
+	par exemple des représentations genrées de certains métiers.
+	\item La confidentialité des données : les informations saisies dans
+	un outil conversationnel peuvent être conservées. Partager des données
+	personnelles ou confidentielles présente donc un risque réel. En
+	Europe, ces enjeux sont encadrés par le RGPD.
+	\item Le coût énergétique : l'entraînement d'un LLM et son utilisation
+	quotidienne par des millions de personnes mobilisent d'importantes
+	ressources de calcul.
+	\item L'absence de compréhension et de transparence : un LLM ne possède
+	ni conscience ni expérience du monde, et il est difficile d'expliquer
+	pourquoi il produit une réponse plutôt qu'une autre.
+\end{itemize}
 
-	\subsection{Les limites du raisonnement et du contexte}
+\section{Synthèse et bonnes pratiques}
 
-	Les LLM restent fragiles face aux calculs longs et aux raisonnements
-	comportant de nombreuses étapes : une légère reformulation de l'énoncé
-	peut changer la réponse. Ils ne peuvent en outre traiter qu'une
-	quantité limitée de texte à la fois (la fenêtre de contexte), et
-	exploitent moins bien les informations placées au milieu d'un long
-	document.
+Chaque capacité des LLM s'accompagne d'une limite :
 
-	\newpage
+\begin{itemize}
+	\item Textes fluides et adaptés au contexte, mais hallucinations
+	présentées avec assurance.
+	\item Large éventail de connaissances, mais connaissances figées.
+	\item Polyvalence et apprentissage en contexte, mais dépendance à la
+	formulation de la consigne.
+	\item Raisonnement guidé et programmation, mais erreurs sur les calculs
+	et les raisonnements longs.
+	\item Multilinguisme et multimodalité, mais biais et fenêtre de
+	contexte limitée.
+\end{itemize}
 
-	\section{Les limites éthiques, sociales et environnementales}
+Pour un usage responsable, il convient de :
 
-	Au-delà des aspects techniques, l'usage des LLM soulève des questions
-	qui concernent les utilisateurs, les organisations et la société dans
-	son ensemble.
+\begin{enumerate}
+	\item Vérifier les faits importants dans des sources fiables.
+	\item Formuler des consignes précises (contexte, rôle, contraintes).
+	\item Ne jamais partager de données sensibles.
+	\item Conserver un esprit critique : le LLM est un assistant, non une
+	source d'autorité.
+\end{enumerate}
 
-	\subsection{Les biais}
+\section{Conclusion}
 
-	Les LLM apprennent à partir de textes produits par des humains et
-	reproduisent donc les stéréotypes qui y sont présents :
-	représentations genrées de certains métiers, préjugés culturels ou
-	domination de certaines langues et de certains points de vue. Ces
-	biais peuvent avoir des conséquences concrètes lorsque les modèles
-	servent à trier des candidatures ou à produire des contenus éducatifs.
-
-	\subsection{La confidentialité des données}
-
-	Les informations saisies dans un outil conversationnel peuvent être
-	conservées et, selon les conditions d'utilisation, servir à améliorer
-	le service. Partager des données personnelles, des documents internes
-	ou des informations confidentielles présente donc un risque réel.
-	En Europe, ces enjeux sont encadrés par le Règlement général sur la
-	protection des données (RGPD).
-
-	\subsection{Le coût énergétique}
-
-	L'entraînement d'un LLM mobilise d'importantes ressources de calcul
-	pendant de longues périodes, et son utilisation quotidienne par des
-	millions de personnes représente également un coût non négligeable.
-	Ces considérations encouragent la recherche de modèles plus efficaces
-	et un usage proportionné aux besoins réels.
-
-	\subsection{L'absence de compréhension et de transparence}
-
-	Un LLM ne possède ni conscience, ni intention, ni expérience du monde :
-	il manipule des représentations statistiques du langage. De plus, il
-	est difficile d'expliquer pourquoi il produit une réponse plutôt
-	qu'une autre, ce qui complique l'attribution des responsabilités en
-	cas d'erreur, notamment dans la santé, le droit ou l'éducation.
-
-	\newpage
-
-	\section{Synthèse et bonnes pratiques}
-
-	\begin{center}
-		\renewcommand{\arraystretch}{1.4}
-		\begin{tabular}{|p{6.2cm}|p{6.2cm}|}
-			\hline
-			\textbf{\color{BleuPrincipal}Capacités} &
-			\textbf{\color{BleuPrincipal}Limites associées} \\
-			\hline
-			Textes fluides et adaptés au contexte &
-			Hallucinations présentées avec assurance \\
-			\hline
-			Large éventail de connaissances &
-			Connaissances figées \\
-			\hline
-			Polyvalence et apprentissage en contexte &
-			Dépendance à la formulation de la consigne \\
-			\hline
-			Raisonnement guidé et programmation &
-			Erreurs sur les calculs et raisonnements longs \\
-			\hline
-			Multilinguisme et multimodalité &
-			Biais et fenêtre de contexte limitée \\
-			\hline
-		\end{tabular}
-	\end{center}
-
-	Pour un usage responsable, il convient de \textbf{vérifier} les faits
-	importants dans des sources fiables, de \textbf{formuler des consignes
-	précises} (contexte, rôle, contraintes), de \textbf{ne jamais partager}
-	de données sensibles et de \textbf{conserver un esprit critique} :
-	le LLM est un assistant, non une source d'autorité.
-
-	\section*{Conclusion}
-
-	Les LLM disposent de capacités remarquables pour comprendre et produire
-	du langage, s'adapter à de nombreuses tâches et assister l'utilisateur
-	dans des domaines variés. Ces mêmes mécanismes expliquent toutefois
-	leurs limites : parce qu'ils génèrent un texte probable plutôt qu'un
-	texte vérifié, ils peuvent halluciner, reproduire des biais ou commettre
-	des erreurs de raisonnement. Ce sont donc des outils puissants mais
-	faillibles, dont la valeur dépend de la rigueur de leur utilisation.
-	Cette exigence rejoint directement la question de l'évaluation des
-	performances, traitée dans le chapitre suivant.
+Les LLM disposent de capacités remarquables pour comprendre et produire du
+langage et s'adapter à de nombreuses tâches. Ces mêmes mécanismes
+expliquent toutefois leurs limites : parce qu'ils génèrent un texte
+probable plutôt qu'un texte vérifié, ils peuvent halluciner, reproduire
+des biais ou commettre des erreurs de raisonnement. Ce sont donc des
+outils puissants mais faillibles, dont la valeur dépend de la rigueur de
+leur utilisation.
 
 \end{document}
