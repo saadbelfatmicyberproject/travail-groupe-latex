@@ -41,6 +41,19 @@
 
 \color{NoirTexte}
 
+%==================== STYLE DES TITRES ====================
+
+\titleformat{\section}
+{\color{BleuPrincipal}\Large\bfseries}
+{\thesection}{0.7em}{}
+
+\titleformat{\subsection}
+{\color{BleuSecondaire}\large\bfseries}
+{\thesubsection}{0.7em}{}
+
+\titlespacing*{\section}{0pt}{1cm}{0.4cm}
+\titlespacing*{\subsection}{0pt}{0.5cm}{0.2cm}
+
 %==================== EN-TETE ET PIED DE PAGE ====================
 
 \pagestyle{fancy}
@@ -65,58 +78,30 @@
 	pdfauthor={Rapport scientifique}
 }
 
-%==================== TITRE DU SOMMAIRE ====================
+%==================== TITRE DU DOCUMENT ====================
 
-\newcommand{\TitreSommaire}{%
-	\begin{center}
-		
-		\vspace*{0.2cm}
-		
-		{\color{BleuPrincipal}
-			\fontsize{27}{32}\selectfont
-			\bfseries
-			SOMMAIRE
-		}
-		
-		\vspace{0.4cm}
-		
-		{\color{BleuPrincipal}
-			\fontsize{16}{20}\selectfont
-			\bfseries
-			Les modèles de langage de grande taille (LLM)
-		}
-		
-		\vspace{0.3cm}
-		
-	\end{center}
+\title{
+	{\Large\bfseries\color{BleuSecondaire}
+		RAPPORT SCIENTIFIQUE}
+	
+	\vspace{1.1cm}
+	
+	{\LARGE\bfseries\color{BleuPrincipal}
+		Les modèles de langage de grande taille (LLM)}
 }
 
-%==================== STYLE DES CHAPITRES ====================
-
-\newcommand{\TitreChapitre}[2]{%
-	\par\vspace{0.45cm}
-	\noindent
-	{\color{BleuPrincipal}
-		\fontsize{14}{17}\selectfont
-		\bfseries #1 : #2}
-	\par\vspace{0.12cm}
+\author{
+	\normalsize
+	EL MAIMOUNI Anas\\
+	TABIK Mouad\\
+	BELFATMI Saad\\
+	ELAISSAOUI Yahya
+	\\[0.8cm]
+	\textbf{Encadré par :}\\
+	Pr. JIBOUNI
 }
 
-%==================== STYLE DES SOUS-TITRES ====================
-
-\newcommand{\TitreSous}[2]{%
-	\par
-	\noindent
-	\hspace{0.45cm}
-	{\color{BleuSecondaire}
-		\fontsize{10.5}{13}\selectfont
-		\bfseries #1}
-	\hspace{0.15cm}
-	{\color{NoirTexte}
-		\fontsize{10.5}{13}\selectfont
-		#2}
-	\par\vspace{0.07cm}
-}
+\date{}
 
 %==================== DEBUT DU DOCUMENT ====================
 
@@ -126,8 +111,6 @@
 	%                 PAGE DE GARDE
 	%==================================================
 	
-	% Configuration spéciale de la page de garde
-	
 	\newgeometry{
 		a4paper,
 		left=2.7cm,
@@ -136,100 +119,78 @@
 		bottom=2cm
 	}
 	
-	\begin{titlepage}
-		
-		\thispagestyle{empty}
-		
-		\begin{center}
-			
-			%==================== LOGO ECOLE ====================
-			
-			\vspace*{-1.8cm}
-			
-			\includegraphics[
-			width=\textwidth,
-			keepaspectratio
-			]{IMAGE.00.png}
-			
-			%==================== TITLE ====================
-			
-			\vspace{1.3cm}
-			
-			{\Large\bfseries\color{BleuSecondaire}
-				RAPPORT SCIENTIFIQUE}
-			
-			\vspace{1.1cm}
-			
-			{\LARGE\bfseries\color{BleuPrincipal}
-				Les modèles de langage de grande taille (LLM)}
-			
-			%==================== INFORMATION ====================
-			
-			\vspace{3.5cm}
-			
-			\begin{minipage}{0.85\textwidth}
-				
-				\begin{flushleft}
-					
-					%==================== MODULE ====================
-					
-					{\large\bfseries\color{BleuPrincipal}
-						Module :}
-					
-					\vspace{0.08cm}
-					
-					\hspace{0.5cm}
-					{\normalsize\bfseries
-						OUTILS NUMÉRIQUES, PROGRAMMATION
-						COLLABORATIVE ET CULTURE DIGITALE
-					}
-					
-					\vspace{0.8cm}
-					
-					%==================== REALISE PAR ====================
-					
-					{\large\bfseries\color{BleuPrincipal}
-						Réalisé par :}
-					
-					\vspace{0.08cm}
-					
-					{\normalsize
-						\begin{itemize}
-							\setlength{\itemsep}{0pt}
-							\setlength{\topsep}{0pt}
-							\setlength{\parskip}{0pt}
-							
-							\item EL MAIMOUNI Anas
-							\item TABIK Mouad
-							\item BELFATMI Saad
-							\item ELAISSAOUI Yahya
-							
-						\end{itemize}
-					}
-					
-					\vspace{0.8cm}
-					
-					%==================== ENCADRE PAR ====================
-					
-					{\large\bfseries\color{BleuPrincipal}
-						Encadré par :}
-					
-					\vspace{0.08cm}
-					
-					\hspace{0.5cm}
-					{\normalsize
-						Pr. JIBOUNI
-					}
-					
-				\end{flushleft}
-				
-			\end{minipage}
-			
-		\end{center}
-		
-	\end{titlepage}
+	\thispagestyle{empty}
 	
-	% Retour à la mise en page normale du rapport
+	\begin{center}
+		
+		\vspace*{-1.2cm}
+		
+		% Logo de l'établissement
+		
+		\includegraphics[
+		width=0.85\textwidth,
+		height=2.5cm,
+		keepaspectratio
+		]{IMAGE.00.png}
+		
+		\vspace{0.5cm}
+		
+		% Module
+		
+		{\large\bfseries\color{BleuPrincipal}
+			Module :}
+		
+		\vspace{0.15cm}
+		
+		{\normalsize\bfseries
+			OUTILS NUMÉRIQUES, PROGRAMMATION\\
+			COLLABORATIVE ET CULTURE DIGITALE
+		}
+		
+		\vspace{0.8cm}
+		
+		% Rapport scientifique
+		
+		{\Large\bfseries\color{BleuSecondaire}
+			RAPPORT SCIENTIFIQUE}
+		
+		\vspace{0.5cm}
+		
+		% Titre principal
+		
+		{\LARGE\bfseries\color{BleuPrincipal}
+			Les modèles de langage de grande taille (LLM)}
+		
+		\vspace{1cm}
+		
+		% Auteurs
+		
+		{\large\bfseries\color{BleuPrincipal}
+			Réalisé par :}
+		
+		\vspace{0.3cm}
+		
+		{\normalsize
+			EL MAIMOUNI Anas\\
+			TABIK Mouad\\
+			BELFATMI Saad\\
+			ELAISSAOUI Yahya
+		}
+		
+		\vspace{0.7cm}
+		
+		% Encadrant
+		
+		{\large\bfseries\color{BleuPrincipal}
+			Encadré par :}
+		
+		\vspace{0.2cm}
+		
+		{\normalsize\bfseries
+			Pr. JIBOUNI
+		}
+		
+	\end{center}
 	
 	\restoregeometry
 	
@@ -237,137 +198,156 @@
 	%                    SOMMAIRE
 	%==================================================
 	
-	\TitreSommaire
+	\newpage
+	
+	\begin{center}
+		
+		{\color{BleuPrincipal}
+			\fontsize{27}{32}\selectfont
+			\bfseries SOMMAIRE}
+		
+		\vspace{0.3cm}
+		
+		{\color{BleuPrincipal}
+			\Large\bfseries
+			Les modèles de langage de grande taille (LLM)}
+		
+	\end{center}
+	
+	\vspace{0.5cm}
+	
+	% Afficher les sections et les sous-sections
+	
+	\setcounter{tocdepth}{2}
+	
+	\tableofcontents
+	
+	\newpage
 	
 	%==================================================
 	% CHAPITRE 1
 	%==================================================
 	
-	\TitreChapitre{CHAPITRE 1}
-	{Qu'est-ce qu'un LLM et comment fonctionne-t-il ?}
+	\section{CHAPITRE 1 : Qu'est-ce qu'un LLM et comment fonctionne-t-il ?}
 	
-	\TitreSous{1.}{Introduction générale}
+	\subsection{Introduction générale}
 	
-	\TitreSous{2.}{Définition et caractéristiques des LLM}
+	\subsection{Définition et caractéristiques des LLM}
 	
-	\TitreSous{2.1}{Définition générale}
+	\subsection{Définition générale}
 	
-	\TitreSous{2.2}{Principe général de fonctionnement}
+	\subsection{Principe général de fonctionnement}
 	
-	\TitreSous{2.3}{Les données d'entraînement}
+	\subsection{Les données d'entraînement}
 	
-	\TitreSous{3.}{Principales fonctionnalités des LLM}
+	\subsection{Principales fonctionnalités des LLM}
 	
-	\TitreSous{3.1}{Exploitation des connaissances}
+	\subsection{Exploitation des connaissances}
 	
-	\TitreSous{3.2}{Génération du langage naturel}
+	\subsection{Génération du langage naturel}
 	
-	\TitreSous{3.3}{Raisonnement complexe}
+	\subsection{Raisonnement complexe}
 	
-	\TitreSous{3.4}{Assistance à la programmation}
+	\subsection{Assistance à la programmation}
 	
-	\TitreSous{3.5}{Applications dans différents domaines}
+	\subsection{Applications dans différents domaines}
 	
 	%==================================================
 	% CHAPITRE 2
 	%==================================================
 	
-	\TitreChapitre{CHAPITRE 2}
-	{Capacités et limites des LLM}
+	\section{CHAPITRE 2 : Capacités et limites des LLM}
 	
-	\TitreSous{}{Introduction}
+	\subsection{Introduction}
 	
-	\TitreSous{1.}{Les capacités des LLM}
+	\subsection{Les capacités des LLM}
 	
-	\TitreSous{1.1}{La compréhension et la génération du langage}
+	\subsection{La compréhension et la génération du langage}
 	
-	\TitreSous{1.2}{L'apprentissage en contexte et la polyvalence}
+	\subsection{L'apprentissage en contexte et la polyvalence}
 	
-	\TitreSous{1.3}{Le raisonnement, la programmation et la multimodalité}
+	\subsection{Le raisonnement, la programmation et la multimodalité}
 	
-	\TitreSous{1.4}{L'origine de ces capacités}
+	\subsection{L'origine de ces capacités}
 	
-	\TitreSous{2.}{Les limites techniques des LLM}
+	\subsection{Les limites techniques des LLM}
 	
-	\TitreSous{2.1}{Les hallucinations}
+	\subsection{Les hallucinations}
 	
-	\TitreSous{2.2}{Des connaissances figées}
+	\subsection{Des connaissances figées}
 	
-	\TitreSous{3.}{Les limites du raisonnement et du contexte}
+	\subsection{Les limites du raisonnement et du contexte}
 	
-	\TitreSous{3.1}{Les limites éthiques, sociales et environnementales}
+	\subsection{Les limites éthiques, sociales et environnementales}
 	
-	\TitreSous{3.1}{Les biais}
+	\subsection{Les biais}
 	
-	\TitreSous{3.2}{La confidentialité des données}
+	\subsection{La confidentialité des données}
 	
-	\TitreSous{3.3}{Le coût énergétique}
+	\subsection{Le coût énergétique}
 	
-	\TitreSous{3.4}{L'absence de compréhension et de transparence}
+	\subsection{L'absence de compréhension et de transparence}
 	
-	\TitreSous{4.}{Synthèse et bonnes pratiques}
+	\subsection{Synthèse et bonnes pratiques}
 	
-	\TitreSous{}{Conclusion}
+	\subsection{Conclusion}
 	
 	%==================================================
 	% CHAPITRE 3
 	%==================================================
 	
-	\TitreChapitre{CHAPITRE 3}
-	{Applications des LLM}
+	\section{CHAPITRE 3 : Applications des LLM}
 	
-	\TitreSous{1.}{Applications des Large Language Models}
+	\subsection{Applications des Large Language Models}
 	
-	\TitreSous{1.1}{Applications dans les études}
+	\subsection{Applications dans les études}
 	
-	\TitreSous{1.2}{Applications dans le travail}
+	\subsection{Applications dans le travail}
 	
-	\TitreSous{1.3}{Applications dans la création}
+	\subsection{Applications dans la création}
 	
-	\TitreSous{1.4}{Applications dans la vie quotidienne}
+	\subsection{Applications dans la vie quotidienne}
 	
-	\TitreSous{1.5}{Synthèse des principales applications}
+	\subsection{Synthèse des principales applications}
 	
-	\TitreSous{1.6}{Conclusion}
+	\subsection{Conclusion}
 	
 	%==================================================
 	% CHAPITRE 4
 	%==================================================
 	
-	\TitreChapitre{CHAPITRE 4}
-	{Évaluation et optimisation des performances des LLM}
+	\section{CHAPITRE 4 : Évaluation et optimisation des performances des LLM}
 	
-	\TitreSous{}{Introduction générale}
+	\subsection{Introduction générale}
 	
-	\TitreSous{1.}{Les critères d’évaluation des LLM}
+	\subsection{Les critères d'évaluation des LLM}
 	
-	\TitreSous{1.1}{La précision et la pertinence des réponses}
+	\subsection{La précision et la pertinence des réponses}
 	
-	\TitreSous{1.2}{La cohérence et la clarté du contenu généré}
+	\subsection{La cohérence et la clarté du contenu généré}
 	
-	\TitreSous{1.3}{La fiabilité et la qualité des informations}
+	\subsection{La fiabilité et la qualité des informations}
 	
-	\TitreSous{2.}{Les méthodes d’évaluation des performances}
+	\subsection{Les méthodes d'évaluation des performances}
 	
-	\TitreSous{2.1}{Les tests et les benchmarks}
+	\subsection{Les tests et les benchmarks}
 	
-	\TitreSous{2.2}{L’évaluation humaine et automatique}
+	\subsection{L'évaluation humaine et automatique}
 	
-	\TitreSous{2.3}{L’analyse des erreurs et des résultats}
+	\subsection{L'analyse des erreurs et des résultats}
 	
-	\TitreSous{3.}{Les stratégies d’optimisation des LLM}
+	\subsection{Les stratégies d'optimisation des LLM}
 	
-	\TitreSous{3.1}{L’amélioration des prompts (Prompt Engineering)}
+	\subsection{L'amélioration des prompts (Prompt Engineering)}
 	
-	\TitreSous{3.2}{L’ajustement des modèles (Fine-tuning)}
+	\subsection{L'ajustement des modèles (Fine-tuning)}
 	
-	\TitreSous{3.3}{L’amélioration de la qualité des données d’entraînement}
+	\subsection{L'amélioration de la qualité des données d'entraînement}
 	
-	\TitreSous{}{Conclusion du chapitre}
+	\subsection{Conclusion du chapitre}
 	
 	%==================================================
-	% FIN DU SOMMAIRE
+	% FIN DU DOCUMENT
 	%==================================================
 	
 \end{document}
-
