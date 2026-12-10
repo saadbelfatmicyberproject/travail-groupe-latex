@@ -1,3 +1,13 @@
+
+
+
+
+
+
+
+
+
+
 \documentclass[12pt,a4paper]{article}
 
 
@@ -238,29 +248,29 @@
 	
 	\restoregeometry
 	
-
 	
-   
-    	
-   	\tableofcontents
-    	
-    
-    	
- 
 	
-
+	
+	
+	\tableofcontents
+	
+	
+	
+	
+	
+	
 	\newpage
-
 	
-
+	
+	
 	
 	\section{\textcolor{blue}{Introduction générale}}
 	
-Le traitement automatique du langage naturel (TALN), connu sous l'appellation anglaise Natural Language Processing (NLP), constitue un domaine de recherche visant à permettre aux systèmes informatiques de traiter, d'analyser et d'interpréter le langage humain. Avec l'augmentation considérable des données textuelles et la diversification des besoins liés à leur exploitation, le développement de systèmes capables de traiter efficacement le langage est devenu un enjeu majeur.
-
-Cependant, le langage humain présente une complexité particulière, caractérisée notamment par l'ambiguïté des expressions, la diversité des structures linguistiques et la dépendance du sens au contexte. Les approches traditionnelles, fondées principalement sur des règles prédéfinies ou sur des modèles spécialisés dans des tâches particulières, ont montré certaines limites face à cette complexité. Par ailleurs, la nécessité de développer des systèmes capables de prendre en charge plusieurs tâches linguistiques, tout en exploitant de grandes quantités de données, a progressivement orienté les recherches vers des architectures plus performantes et plus polyvalentes.
-
-Dans ce contexte, les progrès réalisés dans l'apprentissage profond (*Deep Learning*) et l'apparition de l'architecture Transformer (Vaswani et al., 2017) ont ouvert de nouvelles perspectives pour le traitement du langage naturel. Ces avancées ont notamment favorisé le développement de modèles pré-entraînés sur de vastes corpus textuels, conduisant progressivement à l'émergence des grands modèles de langage, désignés par l'expression anglaise *Large Language Models (LLM)* (Zhao et al., 2023).
+	Le traitement automatique du langage naturel (TALN), connu sous l'appellation anglaise Natural Language Processing (NLP), constitue un domaine de recherche visant à permettre aux systèmes informatiques de traiter, d'analyser et d'interpréter le langage humain. Avec l'augmentation considérable des données textuelles et la diversification des besoins liés à leur exploitation, le développement de systèmes capables de traiter efficacement le langage est devenu un enjeu majeur.
+	
+	Cependant, le langage humain présente une complexité particulière, caractérisée notamment par l'ambiguïté des expressions, la diversité des structures linguistiques et la dépendance du sens au contexte. Les approches traditionnelles, fondées principalement sur des règles prédéfinies ou sur des modèles spécialisés dans des tâches particulières, ont montré certaines limites face à cette complexité. Par ailleurs, la nécessité de développer des systèmes capables de prendre en charge plusieurs tâches linguistiques, tout en exploitant de grandes quantités de données, a progressivement orienté les recherches vers des architectures plus performantes et plus polyvalentes.
+	
+	Dans ce contexte, les progrès réalisés dans l'apprentissage profond (*Deep Learning*) et l'apparition de l'architecture Transformer (Vaswani et al., 2017) ont ouvert de nouvelles perspectives pour le traitement du langage naturel. Ces avancées ont notamment favorisé le développement de modèles pré-entraînés sur de vastes corpus textuels, conduisant progressivement à l'émergence des grands modèles de langage, désignés par l'expression anglaise *Large Language Models (LLM)* (Zhao et al., 2023).
 	
 	
 	\section{\textcolor{blue}{Définition et caractéristiques des LLM}}
@@ -560,8 +570,8 @@ Dans ce contexte, les progrès réalisés dans l'apprentissage profond (*Deep Le
 	leur capacité à intervenir dans des contextes
 	variés (Kumar, 2024 ; Shahab et al., 2024).
 	
-
-
+	
+	
 	\newpage
 	\begin{center}
 		{\Large\bfseries\color{NoirTexte}
@@ -570,113 +580,113 @@ Dans ce contexte, les progrès réalisés dans l'apprentissage profond (*Deep Le
 	
 	% Debut du chapitre 2 : titres en noir (uniquement dans ce chapitre)
 	{
-	\titleformat{\section}
-	{\color{NoirTexte}\normalfont\Large\bfseries}
-	{\thesection}{1em}{}
-	
+		\titleformat{\section}
+		{\color{NoirTexte}\normalfont\Large\bfseries}
+		{\thesection}{1em}{}
+		
 		\section{Les capacités des LLM}
-	
-	Les LLM disposent de plusieurs capacités principales :
-	
-	\begin{itemize}
-		\item La compréhension et la génération du langage : un LLM peut
-		interpréter une consigne formulée librement, identifier l'intention
-		de l'utilisateur et produire une réponse adaptée au ton, au niveau de
-		langue et au format demandés. Cette capacité s'étend à de nombreuses
-		langues, avec une qualité plus élevée pour les langues fortement
-		représentées dans les données d'entraînement.
-		\item L'apprentissage en contexte et la polyvalence : il suffit souvent
-		de fournir quelques exemples dans la consigne pour que le modèle
-		reproduise le format ou le raisonnement attendu, sans modification de
-		ses paramètres. Un même modèle peut donc classer des avis, extraire des
-		informations, générer un questionnaire ou proposer un plan de rapport.
-		La qualité du résultat dépend alors fortement de la précision de la
-		consigne, d'où l'importance du prompt engineering.
-		\item Le raisonnement, la programmation et la multimodalité : les LLM
-		récents savent décomposer un problème en étapes successives. En
-		informatique, ils peuvent générer, expliquer ou corriger du code. De
-		nombreux modèles sont aussi multimodaux : ils analysent des images,
-		des tableaux ou des documents PDF.
-	\end{itemize}
-	
-	Ces performances reposent sur trois facteurs principaux :
-	
-	\begin{enumerate}
-		\item L'échelle des données et du nombre de paramètres.
-		\item L'architecture Transformer, dont le mécanisme d'attention relie
-		chaque mot à son contexte.
-		\item L'ajustement par retour humain (RLHF), qui rend les réponses plus
-		utiles et mieux alignées sur les consignes.
-	\end{enumerate}
-	
-	\section{Les limites techniques des LLM}
-	
-	\begin{itemize}
-		\item Les hallucinations : une hallucination est un contenu présenté
-		comme vrai alors qu'il est faux ou invérifiable. Un LLM peut inventer
-		une date, un chiffre ou une référence bibliographique complète, avec
-		des auteurs crédibles. Le risque est accentué par le ton assuré des
-		réponses. Par exemple, à qui demande des sources sur un sujet précis,
-		le modèle peut proposer des articles dont le titre et les auteurs
-		semblent réels, mais qui n'ont jamais été publiés.
-		\item Des connaissances figées : les connaissances d'un LLM s'arrêtent à
-		la date de fin de ses données d'entraînement. Sans accès à des outils
-		de recherche, il ignore les événements récents et peut présenter comme
-		actuelle une information devenue obsolète.
-		\item Les limites du raisonnement et du contexte : les LLM restent
-		fragiles face aux calculs longs et aux raisonnements comportant de
-		nombreuses étapes. Ils ne peuvent en outre traiter qu'une quantité
-		limitée de texte à la fois (la fenêtre de contexte).
-	\end{itemize}
-	
-	\section{Les limites éthiques, sociales et environnementales}
-	
-	\begin{itemize}
-		\item Les biais : les LLM apprennent à partir de textes produits par
-		des humains et reproduisent donc les stéréotypes qui y sont présents,
-		par exemple des représentations genrées de certains métiers.
-		\item La confidentialité des données : les informations saisies dans
-		un outil conversationnel peuvent être conservées. Partager des données
-		personnelles ou confidentielles présente donc un risque réel. En
-		Europe, ces enjeux sont encadrés par le RGPD.
-		\item Le coût énergétique : l'entraînement d'un LLM et son utilisation
-		quotidienne par des millions de personnes mobilisent d'importantes
-		ressources de calcul.
-		\item L'absence de compréhension et de transparence : un LLM ne possède
-		ni conscience ni expérience du monde, et il est difficile d'expliquer
-		pourquoi il produit une réponse plutôt qu'une autre.
-	\end{itemize}
-	
-	\section{Synthèse et bonnes pratiques}
-	
-	Chaque capacité des LLM s'accompagne d'une limite :
-	
-	\begin{itemize}
-		\item Textes fluides et adaptés au contexte, mais hallucinations
-		présentées avec assurance.
-		\item Large éventail de connaissances, mais connaissances figées.
-		\item Polyvalence et apprentissage en contexte, mais dépendance à la
-		formulation de la consigne.
-		\item Raisonnement guidé et programmation, mais erreurs sur les calculs
-		et les raisonnements longs.
-		\item Multilinguisme et multimodalité, mais biais et fenêtre de
-		contexte limitée.
-	\end{itemize}
-	
-	Pour un usage responsable, il convient de :
-	
-	\begin{enumerate}
-		\item Vérifier les faits importants dans des sources fiables.
-		\item Formuler des consignes précises (contexte, rôle, contraintes).
-		\item Ne jamais partager de données sensibles.
-		\item Conserver un esprit critique : le LLM est un assistant, non une
-		source d'autorité.
-	\end{enumerate}
+		
+		Les LLM disposent de plusieurs capacités principales :
+		
+		\begin{itemize}
+			\item La compréhension et la génération du langage : un LLM peut
+			interpréter une consigne formulée librement, identifier l'intention
+			de l'utilisateur et produire une réponse adaptée au ton, au niveau de
+			langue et au format demandés. Cette capacité s'étend à de nombreuses
+			langues, avec une qualité plus élevée pour les langues fortement
+			représentées dans les données d'entraînement.
+			\item L'apprentissage en contexte et la polyvalence : il suffit souvent
+			de fournir quelques exemples dans la consigne pour que le modèle
+			reproduise le format ou le raisonnement attendu, sans modification de
+			ses paramètres. Un même modèle peut donc classer des avis, extraire des
+			informations, générer un questionnaire ou proposer un plan de rapport.
+			La qualité du résultat dépend alors fortement de la précision de la
+			consigne, d'où l'importance du prompt engineering.
+			\item Le raisonnement, la programmation et la multimodalité : les LLM
+			récents savent décomposer un problème en étapes successives. En
+			informatique, ils peuvent générer, expliquer ou corriger du code. De
+			nombreux modèles sont aussi multimodaux : ils analysent des images,
+			des tableaux ou des documents PDF.
+		\end{itemize}
+		
+		Ces performances reposent sur trois facteurs principaux :
+		
+		\begin{enumerate}
+			\item L'échelle des données et du nombre de paramètres.
+			\item L'architecture Transformer, dont le mécanisme d'attention relie
+			chaque mot à son contexte.
+			\item L'ajustement par retour humain (RLHF), qui rend les réponses plus
+			utiles et mieux alignées sur les consignes.
+		\end{enumerate}
+		
+		\section{Les limites techniques des LLM}
+		
+		\begin{itemize}
+			\item Les hallucinations : une hallucination est un contenu présenté
+			comme vrai alors qu'il est faux ou invérifiable. Un LLM peut inventer
+			une date, un chiffre ou une référence bibliographique complète, avec
+			des auteurs crédibles. Le risque est accentué par le ton assuré des
+			réponses. Par exemple, à qui demande des sources sur un sujet précis,
+			le modèle peut proposer des articles dont le titre et les auteurs
+			semblent réels, mais qui n'ont jamais été publiés.
+			\item Des connaissances figées : les connaissances d'un LLM s'arrêtent à
+			la date de fin de ses données d'entraînement. Sans accès à des outils
+			de recherche, il ignore les événements récents et peut présenter comme
+			actuelle une information devenue obsolète.
+			\item Les limites du raisonnement et du contexte : les LLM restent
+			fragiles face aux calculs longs et aux raisonnements comportant de
+			nombreuses étapes. Ils ne peuvent en outre traiter qu'une quantité
+			limitée de texte à la fois (la fenêtre de contexte).
+		\end{itemize}
+		
+		\section{Les limites éthiques, sociales et environnementales}
+		
+		\begin{itemize}
+			\item Les biais : les LLM apprennent à partir de textes produits par
+			des humains et reproduisent donc les stéréotypes qui y sont présents,
+			par exemple des représentations genrées de certains métiers.
+			\item La confidentialité des données : les informations saisies dans
+			un outil conversationnel peuvent être conservées. Partager des données
+			personnelles ou confidentielles présente donc un risque réel. En
+			Europe, ces enjeux sont encadrés par le RGPD.
+			\item Le coût énergétique : l'entraînement d'un LLM et son utilisation
+			quotidienne par des millions de personnes mobilisent d'importantes
+			ressources de calcul.
+			\item L'absence de compréhension et de transparence : un LLM ne possède
+			ni conscience ni expérience du monde, et il est difficile d'expliquer
+			pourquoi il produit une réponse plutôt qu'une autre.
+		\end{itemize}
+		
+		\section{Synthèse et bonnes pratiques}
+		
+		Chaque capacité des LLM s'accompagne d'une limite :
+		
+		\begin{itemize}
+			\item Textes fluides et adaptés au contexte, mais hallucinations
+			présentées avec assurance.
+			\item Large éventail de connaissances, mais connaissances figées.
+			\item Polyvalence et apprentissage en contexte, mais dépendance à la
+			formulation de la consigne.
+			\item Raisonnement guidé et programmation, mais erreurs sur les calculs
+			et les raisonnements longs.
+			\item Multilinguisme et multimodalité, mais biais et fenêtre de
+			contexte limitée.
+		\end{itemize}
+		
+		Pour un usage responsable, il convient de :
+		
+		\begin{enumerate}
+			\item Vérifier les faits importants dans des sources fiables.
+			\item Formuler des consignes précises (contexte, rôle, contraintes).
+			\item Ne jamais partager de données sensibles.
+			\item Conserver un esprit critique : le LLM est un assistant, non une
+			source d'autorité.
+		\end{enumerate}
 	}
 	% Fin du chapitre 2
 	
 	
-\newpage 
+	\newpage 
 	\begin{center}
 		{\Large\bfseries\color{BleuPrincipal}
 			Chapitre 3 : Applications des LLM}
@@ -931,253 +941,6 @@ Dans ce contexte, les progrès réalisés dans l'apprentissage profond (*Deep Le
 	
 	
 	
-	\section{Applications des Large Language Models}
-	
-	Les Large Language Models (LLM) occupent aujourd'hui
-	une place importante dans plusieurs domaines de la vie.
-	Grâce à leur capacité à comprendre et à générer du langage
-	naturel, ils permettent d'assister les utilisateurs dans
-	différentes tâches, notamment dans les études, le travail,
-	la création et la vie quotidienne.
-	
-	Ces modèles, tels que ChatGPT, Gemini et Claude, offrent
-	de nombreuses possibilités pour faciliter l'accès à
-	l'information, améliorer la productivité et stimuler
-	la créativité.
-	
-	
-	\subsection{Applications dans les études}
-	
-	Les LLM représentent des outils utiles pour les étudiants
-	et les enseignants. Ils facilitent l'apprentissage,
-	expliquent des notions complexes et accompagnent les
-	utilisateurs dans leurs activités académiques.
-	
-	Parmi leurs principales utilisations dans le domaine
-	des études, on peut citer :
-	
-	\begin{itemize}[leftmargin=1cm]
-		
-		\item \textbf{Explication des cours :}
-		Les LLM peuvent expliquer des concepts difficiles
-		dans différentes matières, comme les mathématiques,
-		l'informatique, la physique ou les langues.
-		
-		\item \textbf{Résumé des documents :}
-		Ils peuvent résumer des cours, des articles
-		scientifiques et des documents volumineux afin
-		de faciliter la révision.
-		
-		\item \textbf{Aide à la rédaction :}
-		Ils peuvent aider les étudiants à organiser leurs
-		idées, structurer leurs rapports et améliorer
-		la qualité de leurs textes.
-		
-		\item \textbf{Apprentissage des langues :}
-		Ils permettent de pratiquer une langue étrangère,
-		corriger les erreurs grammaticales et proposer
-		des exercices adaptés.
-		
-		\item \textbf{Préparation aux examens :}
-		Ils peuvent générer des quiz, des questions
-		d'entraînement et des exercices avec des explications.
-		
-	\end{itemize}
-	
-	\textbf{Exemple d'utilisation :}
-	
-	Un étudiant qui prépare un examen en intelligence
-	artificielle peut demander à ChatGPT d'expliquer
-	le fonctionnement du réseau de neurones Transformer,
-	de résumer son cours et de générer des questions
-	pour tester ses connaissances.
-	
-	
-	\subsection{Applications dans le travail}
-	
-	Dans le monde professionnel, les LLM contribuent
-	à améliorer la productivité et à simplifier plusieurs
-	tâches administratives, techniques et organisationnelles.
-	
-	Leurs principales applications dans le travail sont :
-	
-	\begin{itemize}[leftmargin=1cm]
-		
-		\item \textbf{Rédaction professionnelle :}
-		Ils peuvent rédiger des e-mails, des rapports,
-		des comptes rendus et des documents professionnels.
-		
-		\item \textbf{Analyse de documents :}
-		Ils peuvent aider à analyser de longs textes,
-		extraire des informations importantes et organiser
-		les données sous forme de résumés.
-		
-		\item \textbf{Programmation informatique :}
-		Ils peuvent proposer du code, expliquer des erreurs,
-		corriger des programmes et accompagner les développeurs
-		dans la résolution de problèmes.
-		
-		\item \textbf{Service client :}
-		Ils peuvent alimenter des assistants virtuels capables
-		de répondre automatiquement aux questions des clients.
-		
-		\item \textbf{Organisation du travail :}
-		Ils peuvent aider à préparer des plannings,
-		organiser des tâches et structurer des projets.
-		
-	\end{itemize}
-	
-	\textbf{Exemple d'utilisation :}
-	
-	Un employé peut utiliser un LLM pour rédiger rapidement
-	un e-mail professionnel, résumer une réunion à partir
-	de ses notes et préparer un rapport destiné à son équipe.
-	
-	
-	
-	\subsection{Applications dans la création}
-	
-	Les LLM constituent également des outils intéressants
-	pour les activités créatives. Ils peuvent accompagner
-	les créateurs dans la production de nouvelles idées
-	et la réalisation de différents contenus.
-	
-	Voici quelques exemples d'applications :
-	
-	\begin{itemize}[leftmargin=1cm]
-		
-		\item \textbf{Création de contenu :}
-		Ils peuvent générer des articles, des publications
-		pour les réseaux sociaux, des descriptions de produits
-		et des scénarios.
-		
-		\item \textbf{Écriture créative :}
-		Ils peuvent aider à écrire des histoires, des dialogues,
-		des poèmes et des idées de romans.
-		
-		\item \textbf{Marketing et publicité :}
-		Ils peuvent proposer des slogans, des campagnes
-		publicitaires et des idées pour promouvoir
-		une marque ou un produit.
-		
-		\item \textbf{Développement d'idées :}
-		Ils peuvent suggérer des concepts originaux,
-		proposer différentes approches et accompagner
-		les créateurs dans leurs projets.
-		
-		\item \textbf{Conception et multimédia :}
-		Ils peuvent aider à préparer des descriptions
-		pour la génération d'images, des scripts vidéo
-		et des contenus multimédias.
-		
-	\end{itemize}
-	
-	\textbf{Exemple d'utilisation :}
-	
-	Un créateur de contenu peut demander à un LLM de proposer
-	des idées de vidéos, de rédiger un scénario et de préparer
-	une description adaptée à une publication sur les réseaux
-	sociaux.
-	
-	
-	\subsection{Applications dans la vie quotidienne}
-	
-	Les LLM ne sont pas uniquement réservés aux étudiants
-	et aux professionnels. Ils peuvent également faciliter
-	plusieurs activités de la vie quotidienne en offrant
-	une assistance accessible et personnalisée.
-	
-	Parmi leurs utilisations courantes, on trouve :
-	
-	\begin{itemize}[leftmargin=1cm]
-		
-		\item \textbf{Recherche d'informations :}
-		Ils permettent d'obtenir rapidement des explications
-		et des réponses à différentes questions.
-		
-		\item \textbf{Organisation personnelle :}
-		Ils peuvent aider à organiser un emploi du temps,
-		préparer une liste de tâches et planifier des activités.
-		
-		\item \textbf{Cuisine :}
-		Ils peuvent proposer des recettes à partir des
-		ingrédients disponibles et expliquer les étapes
-		de préparation.
-		
-		\item \textbf{Voyage :}
-		Ils peuvent aider à préparer un itinéraire,
-		proposer des activités touristiques et organiser
-		un programme de visite.
-		
-		\item \textbf{Communication :}
-		Ils peuvent traduire des messages, corriger des textes
-		et aider à formuler des réponses adaptées
-		à différentes situations.
-		
-	\end{itemize}
-	
-	\textbf{Exemple d'utilisation :}
-	
-	Une personne qui souhaite organiser un voyage peut
-	demander à un LLM de préparer un programme touristique,
-	de proposer des activités selon son budget et de traduire
-	des expressions utiles dans la langue du pays visité.
-	
-	
-	
-	\subsection{Synthèse des principales applications}
-	
-	Le tableau suivant présente une synthèse des domaines
-	d'utilisation des Large Language Models et de leurs
-	exemples les plus représentatifs.
-	
-	\begin{table}[htbp]
-		\centering
-		
-		\renewcommand{\arraystretch}{1.5}
-		
-		\begin{tabular}{|p{3cm}|p{9cm}|}
-			
-			\hline
-			
-			\rowcolor{BleuPrincipal}
-			
-			\textcolor{white}{\textbf{Domaine}} &
-			\textcolor{white}{\textbf{Exemples d'utilisation}} \\
-			
-			\hline
-			
-			Études &
-			Résumé des cours, explication des concepts,
-			préparation aux examens. \\
-			
-			\hline
-			
-			Travail &
-			Rédaction d'e-mails, analyse de documents,
-			programmation et service client. \\
-			
-			\hline
-			
-			Création &
-			Rédaction d'articles, création de scénarios,
-			marketing et génération d'idées. \\
-			
-			\hline
-			
-			Vie quotidienne &
-			Organisation personnelle, traduction,
-			cuisine et planification de voyages. \\
-			
-			\hline
-			
-		\end{tabular}
-		
-		\caption{Principaux domaines d'application des LLM}
-		
-	\end{table}
-	
-	
 	\newpage 
 	\begin{center}
 		{\Large\bfseries\color{NoirTexte}
@@ -1187,217 +950,217 @@ Dans ce contexte, les progrès réalisés dans l'apprentissage profond (*Deep Le
 	
 	% Debut du chapitre 4 : titres en noir (uniquement dans ce chapitre)
 	{
-	\titleformat{\section}
-	{\color{NoirTexte}\normalfont\Large\bfseries}
-	{\thesection}{1em}{}
-	\titleformat{\subsection}
-	{\color{NoirTexte}\normalfont\Large\bfseries}
-	{\thesubsection}{1em}{}
-	
-	\section{Les critères d'évaluation des LLM}
-	
-	L'évaluation d'un grand modèle de langage repose sur plusieurs
-	critères complémentaires. Aucun indicateur unique ne suffit à
-	décrire toutes les qualités d'une réponse : un texte peut être
-	bien rédigé, mais contenir une erreur ; il peut être exact,
-	mais difficile à comprendre. Il faut donc examiner plusieurs
-	dimensions et les adapter à l'objectif de l'utilisation.
-	
-	\subsection{La précision et la pertinence des réponses}
-	
-	La précision désigne le degré d'exactitude des informations
-	fournies. Une réponse précise respecte les faits connus, les
-	données du contexte et les contraintes de la question. Sa
-	vérification peut nécessiter une comparaison avec des documents
-	de référence ou des données validées.
-	
-	La pertinence correspond à l'adéquation entre la réponse et
-	la demande : le modèle doit traiter le sujet principal, respecter
-	les consignes et éviter les développements inutiles. Une réponse
-	peut être exacte tout en étant peu pertinente si elle ne répond
-	pas réellement à la question.
-	
-	\subsection{La cohérence et la clarté du contenu généré}
-	
-	La cohérence concerne l'organisation logique des informations.
-	Les idées doivent s'enchaîner sans contradiction et contribuer
-	au même objectif. La clarté désigne la facilité avec laquelle
-	le lecteur comprend le message. Elle dépend du vocabulaire,
-	de la construction des phrases et de l'organisation des paragraphes.
-	
-	Le niveau de langage doit être adapté au destinataire : une
-	explication destinée à un débutant doit définir les termes
-	techniques, tandis qu'un texte spécialisé peut employer un
-	vocabulaire plus précis.
-	
-	\subsection{La fiabilité et la qualité des informations}
-	
-	La fiabilité renvoie au degré de confiance que l'on peut accorder
-	aux informations produites. Certains LLM peuvent générer des
-	affirmations fausses ou inventer des références tout en adoptant
-	un ton assuré : ce phénomène est appelé \textit{hallucination}.
-	
-	Pour apprécier la fiabilité, il faut vérifier les affirmations
-	importantes à l'aide de sources reconnues, contrôler les chiffres
-	et les dates et repérer les passages insuffisamment justifiés.
-	Le modèle ne doit donc pas être considéré automatiquement comme
-	une source de vérité ; ses réponses nécessitent un examen
-	critique adapté au contexte.	
-
-	
-	\section{Les méthodes d'évaluation des performances}
-	
-	Après avoir défini les critères de qualité, il faut disposer
-	de méthodes permettant de les examiner de manière organisée.
-	L'évaluation peut s'appuyer sur des tests standardisés, sur
-	l'analyse humaine ou sur des outils automatiques. Chaque
-	approche apporte des informations différentes ; leur combinaison
-	permet une appréciation plus équilibrée.
-	
-	\subsection{Les tests et les benchmarks}
-	
-	Un test consiste à soumettre au modèle une tâche afin d'observer
-	sa capacité à produire le résultat attendu. Les questions peuvent
-	porter sur la compréhension, le résumé, la traduction, le
-	raisonnement ou la résolution d'un problème.
-	
-	Les \textit{benchmarks} regroupent des tests organisés selon
-	des objectifs et des règles communes. Ils permettent de comparer
-	plusieurs modèles sur une même base et d'identifier leurs points
-	forts et leurs faiblesses. Cependant, un benchmark ne représente
-	pas toutes les situations réelles : il est utile de le compléter
-	par des exemples proches des usages visés.
-	
-	\subsection{L'évaluation humaine et automatique}
-	
-	L'évaluation humaine consiste à faire examiner les réponses
-	par une ou plusieurs personnes, qui jugent leur exactitude,
-	leur clarté et leur pertinence. Une grille commune peut préciser
-	les critères et les niveaux de notation afin de rendre les
-	appréciations plus régulières.
-	
-	L'évaluation automatique utilise des programmes et des
-	indicateurs pour analyser rapidement un grand nombre de réponses.
-	Elle assure une certaine régularité, mais un score ne traduit
-	pas toujours le sens réel d'un texte.
-	
-	Les deux approches sont donc complémentaires : l'une apporte
-	une appréciation contextualisée, l'autre facilite le traitement
-	systématique des résultats.
-	
-	\subsection{L'analyse des erreurs et des résultats}
-	
-	L'analyse des erreurs cherche à comprendre pourquoi un modèle
-	ne fournit pas le résultat attendu. Les difficultés peuvent
-	prendre la forme d'une erreur factuelle, d'une contradiction,
-	d'une mauvaise interprétation, d'une omission ou d'une réponse
-	hors sujet.
-	
-	Les classer par catégorie permet de repérer les problèmes
-	récurrents. Il faut aussi tenir compte de leur gravité : une
-	imprécision mineure n'a pas le même impact qu'une information
-	fausse dans un contexte exigeant une grande exactitude.
-	
-	Les résultats peuvent être présentés dans un tableau indiquant
-	la tâche, le critère, l'erreur et un commentaire. Les conclusions
-	doivent enfin rester proportionnelles au nombre et à la nature
-	des tests réalisés.
-	
-	
-	\section{Les stratégies d'optimisation des LLM}
-	
-	L'optimisation regroupe les méthodes qui cherchent à améliorer
-	les réponses d'un modèle ou à mieux l'adapter à une tâche.
-	Elle peut agir sur les instructions, sur le modèle lui-même
-	ou sur les données utilisées. Le choix d'une stratégie doit
-	partir du problème observé : une consigne mieux structurée
-	peut parfois suffire, sans modifier le modèle.
-	
-	\subsection{L'amélioration des prompts (Prompt Engineering)}
-	
-	Le \textit{Prompt Engineering} consiste à concevoir des
-	instructions claires pour guider le modèle. Le prompt précise
-	la tâche, le contexte, le format attendu et les contraintes
-	éventuelles.
-	
-	Une demande efficace indique l'action souhaitée, par exemple
-	expliquer, résumer ou comparer, et fournit les informations
-	nécessaires. Pour une tâche complexe, il est utile de séparer
-	le travail en étapes.
-	
-	L'amélioration repose sur des essais successifs : l'utilisateur
-	observe la réponse, repère les éléments manquants et ajuste
-	sa consigne. Cette méthode peut améliorer la pertinence,
-	mais ne garantit pas l'exactitude des informations.
-	
-	\subsection{L'ajustement des modèles (Fine-tuning)}
-	
-	Le \textit{Fine-tuning}, ou ajustement fin, consiste à poursuivre
-	l'entraînement d'un modèle préexistant avec des données
-	sélectionnées pour une tâche ou un domaine particulier.
-	Il permet notamment d'adapter le vocabulaire ou le format
-	des réponses à des besoins spécialisés.
-	
-	La qualité des données est essentielle : elles doivent être
-	pertinentes, variées et vérifiées. Il faut séparer les exemples
-	d'entraînement de ceux qui servent à l'évaluation afin de
-	vérifier les progrès sur des cas nouveaux.
-	
-	Cette méthode demande généralement davantage de ressources
-	techniques qu'une amélioration de prompt et doit être choisie
-	en fonction du besoin réel.
-	
-	\subsection{L'amélioration de la qualité des données d'entraînement}
-	
-	Les données influencent les régularités apprises par le modèle
-	et les réponses qu'il peut produire. Leur quantité ne garantit
-	pas leur qualité : des contenus peu fiables, répétitifs ou
-	déséquilibrés peuvent introduire des erreurs et renforcer
-	certains biais.
-	
-	L'amélioration commence par la sélection de sources pertinentes,
-	puis par le repérage des doublons, des erreurs de format et
-	des éléments incomplets. La diversité des exemples est également
-	importante pour éviter un apprentissage trop limité.
-	
-	Après toute modification, une nouvelle évaluation doit vérifier
-	que les résultats se sont réellement améliorés.
-	
-	
-	
-	\section{Validation et amélioration continue des performances des LLM}
-	
-	\subsection{La validation des résultats après l'optimisation}
-	
-	Après l'application des différentes stratégies d'optimisation, une étape de validation est indispensable afin de vérifier leur efficacité et de mesurer les améliorations obtenues. Cette phase consiste à comparer les performances du modèle avant et après l'optimisation, en utilisant les mêmes critères et des conditions de test similaires. Elle permet notamment d'évaluer l'évolution de la précision, de la cohérence, de la pertinence et de la qualité des réponses générées.
-	
-	La validation repose sur l'utilisation de jeux de données de test et de différents scénarios permettant d'examiner le comportement du modèle dans plusieurs situations. Les résultats obtenus sont ensuite analysés afin d'identifier les points forts et les éventuelles limites de l'optimisation. Il est également important de vérifier que les améliorations apportées à une fonctionnalité ne provoquent pas une diminution de la qualité dans d'autres domaines.
-	
-	Ainsi, cette étape permet de confirmer que les modifications réalisées apportent une réelle valeur ajoutée. Elle constitue une garantie essentielle avant le déploiement du modèle dans un environnement réel.
-	
-	\subsection{Le suivi des performances et la détection des anomalies}
-	
-	Le suivi des performances représente une opération continue qui permet de contrôler le comportement d'un LLM après sa mise en service. En effet, les performances d'un modèle peuvent évoluer en fonction des nouvelles données, des changements dans les demandes des utilisateurs et des conditions d'utilisation. Il est donc nécessaire de surveiller régulièrement plusieurs indicateurs, tels que la précision des réponses, le temps de génération, la stabilité et la consommation des ressources informatiques.
-	
-	Par ailleurs, la détection des anomalies joue un rôle important dans le maintien de la fiabilité du modèle. Elle consiste à identifier les comportements inhabituels, les réponses incohérentes, les erreurs répétitives ou les variations inattendues des performances. Ces anomalies peuvent révéler un problème lié aux données, au fonctionnement du modèle ou à son environnement d'exécution.
-	
-	Pour assurer un suivi efficace, des mécanismes de contrôle et des évaluations périodiques peuvent être mis en place. Les informations collectées facilitent l'identification rapide des problèmes et permettent de prendre les mesures correctives nécessaires. De cette manière, le suivi continu contribue à préserver la qualité, la disponibilité et la fiabilité des LLM sur le long terme.
-	
-	
-	\subsection{Les perspectives d'amélioration et les évolutions technologiques}
-	
-	Les Large Language Models connaissent une évolution rapide grâce aux progrès réalisés dans le domaine de l'intelligence artificielle. Les recherches actuelles visent principalement à améliorer leurs capacités de compréhension, leur précision, leur raisonnement et leur adaptation à différents contextes d'utilisation. Ces avancées ouvrent de nouvelles perspectives pour concevoir des modèles plus performants et plus fiables.
-	
-	Parmi les principales pistes d'amélioration figurent l'utilisation de données d'entraînement de meilleure qualité, le développement de nouvelles architectures, l'optimisation des mécanismes d'attention et l'intégration de techniques de récupération d'informations externes. Ces approches peuvent contribuer à réduire certaines erreurs, à enrichir les réponses générées et à améliorer l'exploitation des connaissances disponibles.
-	
-	En outre, les évolutions technologiques cherchent à rendre les modèles moins coûteux en ressources informatiques et plus rapides dans le traitement des requêtes. L'amélioration de la sécurité, la réduction des biais et le renforcement de la transparence constituent également des objectifs importants. À long terme, ces progrès devraient permettre de développer des LLM capables de répondre à des besoins de plus en plus variés, tout en garantissant un meilleur équilibre entre performance, fiabilité et efficacité.
+		\titleformat{\section}
+		{\color{NoirTexte}\normalfont\Large\bfseries}
+		{\thesection}{1em}{}
+		\titleformat{\subsection}
+		{\color{NoirTexte}\normalfont\Large\bfseries}
+		{\thesubsection}{1em}{}
+		
+		\section{Les critères d'évaluation des LLM}
+		
+		L'évaluation d'un grand modèle de langage repose sur plusieurs
+		critères complémentaires. Aucun indicateur unique ne suffit à
+		décrire toutes les qualités d'une réponse : un texte peut être
+		bien rédigé, mais contenir une erreur ; il peut être exact,
+		mais difficile à comprendre. Il faut donc examiner plusieurs
+		dimensions et les adapter à l'objectif de l'utilisation.
+		
+		\subsection{La précision et la pertinence des réponses}
+		
+		La précision désigne le degré d'exactitude des informations
+		fournies. Une réponse précise respecte les faits connus, les
+		données du contexte et les contraintes de la question. Sa
+		vérification peut nécessiter une comparaison avec des documents
+		de référence ou des données validées.
+		
+		La pertinence correspond à l'adéquation entre la réponse et
+		la demande : le modèle doit traiter le sujet principal, respecter
+		les consignes et éviter les développements inutiles. Une réponse
+		peut être exacte tout en étant peu pertinente si elle ne répond
+		pas réellement à la question.
+		
+		\subsection{La cohérence et la clarté du contenu généré}
+		
+		La cohérence concerne l'organisation logique des informations.
+		Les idées doivent s'enchaîner sans contradiction et contribuer
+		au même objectif. La clarté désigne la facilité avec laquelle
+		le lecteur comprend le message. Elle dépend du vocabulaire,
+		de la construction des phrases et de l'organisation des paragraphes.
+		
+		Le niveau de langage doit être adapté au destinataire : une
+		explication destinée à un débutant doit définir les termes
+		techniques, tandis qu'un texte spécialisé peut employer un
+		vocabulaire plus précis.
+		
+		\subsection{La fiabilité et la qualité des informations}
+		
+		La fiabilité renvoie au degré de confiance que l'on peut accorder
+		aux informations produites. Certains LLM peuvent générer des
+		affirmations fausses ou inventer des références tout en adoptant
+		un ton assuré : ce phénomène est appelé \textit{hallucination}.
+		
+		Pour apprécier la fiabilité, il faut vérifier les affirmations
+		importantes à l'aide de sources reconnues, contrôler les chiffres
+		et les dates et repérer les passages insuffisamment justifiés.
+		Le modèle ne doit donc pas être considéré automatiquement comme
+		une source de vérité ; ses réponses nécessitent un examen
+		critique adapté au contexte.	
+		
+		
+		\section{Les méthodes d'évaluation des performances}
+		
+		Après avoir défini les critères de qualité, il faut disposer
+		de méthodes permettant de les examiner de manière organisée.
+		L'évaluation peut s'appuyer sur des tests standardisés, sur
+		l'analyse humaine ou sur des outils automatiques. Chaque
+		approche apporte des informations différentes ; leur combinaison
+		permet une appréciation plus équilibrée.
+		
+		\subsection{Les tests et les benchmarks}
+		
+		Un test consiste à soumettre au modèle une tâche afin d'observer
+		sa capacité à produire le résultat attendu. Les questions peuvent
+		porter sur la compréhension, le résumé, la traduction, le
+		raisonnement ou la résolution d'un problème.
+		
+		Les \textit{benchmarks} regroupent des tests organisés selon
+		des objectifs et des règles communes. Ils permettent de comparer
+		plusieurs modèles sur une même base et d'identifier leurs points
+		forts et leurs faiblesses. Cependant, un benchmark ne représente
+		pas toutes les situations réelles : il est utile de le compléter
+		par des exemples proches des usages visés.
+		
+		\subsection{L'évaluation humaine et automatique}
+		
+		L'évaluation humaine consiste à faire examiner les réponses
+		par une ou plusieurs personnes, qui jugent leur exactitude,
+		leur clarté et leur pertinence. Une grille commune peut préciser
+		les critères et les niveaux de notation afin de rendre les
+		appréciations plus régulières.
+		
+		L'évaluation automatique utilise des programmes et des
+		indicateurs pour analyser rapidement un grand nombre de réponses.
+		Elle assure une certaine régularité, mais un score ne traduit
+		pas toujours le sens réel d'un texte.
+		
+		Les deux approches sont donc complémentaires : l'une apporte
+		une appréciation contextualisée, l'autre facilite le traitement
+		systématique des résultats.
+		
+		\subsection{L'analyse des erreurs et des résultats}
+		
+		L'analyse des erreurs cherche à comprendre pourquoi un modèle
+		ne fournit pas le résultat attendu. Les difficultés peuvent
+		prendre la forme d'une erreur factuelle, d'une contradiction,
+		d'une mauvaise interprétation, d'une omission ou d'une réponse
+		hors sujet.
+		
+		Les classer par catégorie permet de repérer les problèmes
+		récurrents. Il faut aussi tenir compte de leur gravité : une
+		imprécision mineure n'a pas le même impact qu'une information
+		fausse dans un contexte exigeant une grande exactitude.
+		
+		Les résultats peuvent être présentés dans un tableau indiquant
+		la tâche, le critère, l'erreur et un commentaire. Les conclusions
+		doivent enfin rester proportionnelles au nombre et à la nature
+		des tests réalisés.
+		
+		
+		\section{Les stratégies d'optimisation des LLM}
+		
+		L'optimisation regroupe les méthodes qui cherchent à améliorer
+		les réponses d'un modèle ou à mieux l'adapter à une tâche.
+		Elle peut agir sur les instructions, sur le modèle lui-même
+		ou sur les données utilisées. Le choix d'une stratégie doit
+		partir du problème observé : une consigne mieux structurée
+		peut parfois suffire, sans modifier le modèle.
+		
+		\subsection{L'amélioration des prompts (Prompt Engineering)}
+		
+		Le \textit{Prompt Engineering} consiste à concevoir des
+		instructions claires pour guider le modèle. Le prompt précise
+		la tâche, le contexte, le format attendu et les contraintes
+		éventuelles.
+		
+		Une demande efficace indique l'action souhaitée, par exemple
+		expliquer, résumer ou comparer, et fournit les informations
+		nécessaires. Pour une tâche complexe, il est utile de séparer
+		le travail en étapes.
+		
+		L'amélioration repose sur des essais successifs : l'utilisateur
+		observe la réponse, repère les éléments manquants et ajuste
+		sa consigne. Cette méthode peut améliorer la pertinence,
+		mais ne garantit pas l'exactitude des informations.
+		
+		\subsection{L'ajustement des modèles (Fine-tuning)}
+		
+		Le \textit{Fine-tuning}, ou ajustement fin, consiste à poursuivre
+		l'entraînement d'un modèle préexistant avec des données
+		sélectionnées pour une tâche ou un domaine particulier.
+		Il permet notamment d'adapter le vocabulaire ou le format
+		des réponses à des besoins spécialisés.
+		
+		La qualité des données est essentielle : elles doivent être
+		pertinentes, variées et vérifiées. Il faut séparer les exemples
+		d'entraînement de ceux qui servent à l'évaluation afin de
+		vérifier les progrès sur des cas nouveaux.
+		
+		Cette méthode demande généralement davantage de ressources
+		techniques qu'une amélioration de prompt et doit être choisie
+		en fonction du besoin réel.
+		
+		\subsection{L'amélioration de la qualité des données d'entraînement}
+		
+		Les données influencent les régularités apprises par le modèle
+		et les réponses qu'il peut produire. Leur quantité ne garantit
+		pas leur qualité : des contenus peu fiables, répétitifs ou
+		déséquilibrés peuvent introduire des erreurs et renforcer
+		certains biais.
+		
+		L'amélioration commence par la sélection de sources pertinentes,
+		puis par le repérage des doublons, des erreurs de format et
+		des éléments incomplets. La diversité des exemples est également
+		importante pour éviter un apprentissage trop limité.
+		
+		Après toute modification, une nouvelle évaluation doit vérifier
+		que les résultats se sont réellement améliorés.
+		
+		
+		
+		\section{Validation et amélioration continue des performances des LLM}
+		
+		\subsection{La validation des résultats après l'optimisation}
+		
+		Après l'application des différentes stratégies d'optimisation, une étape de validation est indispensable afin de vérifier leur efficacité et de mesurer les améliorations obtenues. Cette phase consiste à comparer les performances du modèle avant et après l'optimisation, en utilisant les mêmes critères et des conditions de test similaires. Elle permet notamment d'évaluer l'évolution de la précision, de la cohérence, de la pertinence et de la qualité des réponses générées.
+		
+		La validation repose sur l'utilisation de jeux de données de test et de différents scénarios permettant d'examiner le comportement du modèle dans plusieurs situations. Les résultats obtenus sont ensuite analysés afin d'identifier les points forts et les éventuelles limites de l'optimisation. Il est également important de vérifier que les améliorations apportées à une fonctionnalité ne provoquent pas une diminution de la qualité dans d'autres domaines.
+		
+		Ainsi, cette étape permet de confirmer que les modifications réalisées apportent une réelle valeur ajoutée. Elle constitue une garantie essentielle avant le déploiement du modèle dans un environnement réel.
+		
+		\subsection{Le suivi des performances et la détection des anomalies}
+		
+		Le suivi des performances représente une opération continue qui permet de contrôler le comportement d'un LLM après sa mise en service. En effet, les performances d'un modèle peuvent évoluer en fonction des nouvelles données, des changements dans les demandes des utilisateurs et des conditions d'utilisation. Il est donc nécessaire de surveiller régulièrement plusieurs indicateurs, tels que la précision des réponses, le temps de génération, la stabilité et la consommation des ressources informatiques.
+		
+		Par ailleurs, la détection des anomalies joue un rôle important dans le maintien de la fiabilité du modèle. Elle consiste à identifier les comportements inhabituels, les réponses incohérentes, les erreurs répétitives ou les variations inattendues des performances. Ces anomalies peuvent révéler un problème lié aux données, au fonctionnement du modèle ou à son environnement d'exécution.
+		
+		Pour assurer un suivi efficace, des mécanismes de contrôle et des évaluations périodiques peuvent être mis en place. Les informations collectées facilitent l'identification rapide des problèmes et permettent de prendre les mesures correctives nécessaires. De cette manière, le suivi continu contribue à préserver la qualité, la disponibilité et la fiabilité des LLM sur le long terme.
+		
+		
+		\subsection{Les perspectives d'amélioration et les évolutions technologiques}
+		
+		Les Large Language Models connaissent une évolution rapide grâce aux progrès réalisés dans le domaine de l'intelligence artificielle. Les recherches actuelles visent principalement à améliorer leurs capacités de compréhension, leur précision, leur raisonnement et leur adaptation à différents contextes d'utilisation. Ces avancées ouvrent de nouvelles perspectives pour concevoir des modèles plus performants et plus fiables.
+		
+		Parmi les principales pistes d'amélioration figurent l'utilisation de données d'entraînement de meilleure qualité, le développement de nouvelles architectures, l'optimisation des mécanismes d'attention et l'intégration de techniques de récupération d'informations externes. Ces approches peuvent contribuer à réduire certaines erreurs, à enrichir les réponses générées et à améliorer l'exploitation des connaissances disponibles.
+		
+		En outre, les évolutions technologiques cherchent à rendre les modèles moins coûteux en ressources informatiques et plus rapides dans le traitement des requêtes. L'amélioration de la sécurité, la réduction des biais et le renforcement de la transparence constituent également des objectifs importants. À long terme, ces progrès devraient permettre de développer des LLM capables de répondre à des besoins de plus en plus variés, tout en garantissant un meilleur équilibre entre performance, fiabilité et efficacité.
 	}
 	% Fin du chapitre 4
-
+	
 	\newpage
 	\begin{center}
 		{\Large\bfseries\color{BleuPrincipal}
-		conclusion générale :}
+			conclusion générale :}
 	\end{center}
 	
 	
@@ -1554,3 +1317,6 @@ Dans ce contexte, les progrès réalisés dans l'apprentissage profond (*Deep Le
 	\url{https://github.com/saadbelfatmicyberproject/travail-groupe-latex}
 	
 \end{document}
+
+
+
