@@ -1,365 +1,3 @@
-
-\documentclass[12pt,a4paper]{article}
-
-%==================== PACKAGES ====================
-
-\usepackage[utf8]{inputenc}
-\usepackage[T1]{fontenc}
-\usepackage[french]{babel}
-\usepackage{newtxtext,newtxmath}
-\usepackage{geometry}
-\usepackage{xcolor}
-\usepackage{graphicx}
-\usepackage{titlesec}
-\usepackage{setspace}
-\usepackage{microtype}
-\usepackage{enumitem}
-\usepackage{fancyhdr}
-\usepackage{hyperref}
-\usepackage{csquotes}
-
-%==================== MISE EN PAGE ====================
-
-\geometry{
-	a4paper,
-	left=2.7cm,
-	right=2.7cm,
-	top=2.5cm,
-	bottom=2.5cm
-}
-
-\onehalfspacing
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{3pt}
-
-%==================== COULEURS ====================
-
-\definecolor{BleuPrincipal}{RGB}{20,65,115}
-\definecolor{BleuSecondaire}{RGB}{40,95,150}
-\definecolor{NoirTexte}{RGB}{25,25,25}
-\definecolor{GrisClair}{RGB}{225,230,236}
-
-\color{NoirTexte}
-
-%==================== STYLE DES TITRES ====================
-
-\titleformat{\section}
-{\color{BleuPrincipal}\Large\bfseries}
-{\thesection}{0.7em}{}
-
-\titleformat{\subsection}
-{\color{BleuSecondaire}\large\bfseries}
-{\thesubsection}{0.7em}{}
-
-\titlespacing*{\section}{0pt}{1cm}{0.4cm}
-\titlespacing*{\subsection}{0pt}{0.5cm}{0.2cm}
-
-%==================== EN-TETE ET PIED DE PAGE ====================
-
-\pagestyle{fancy}
-\fancyhf{}
-
-\fancyhead[R]{\small\textcolor{BleuPrincipal}
-	{Large Language Models}}
-
-\renewcommand{\headrulewidth}{0.4pt}
-\renewcommand{\footrulewidth}{0pt}
-
-\fancyfoot[C]{\small\thepage}
-
-%==================== HYPERREF ====================
-
-\hypersetup{
-	colorlinks=true,
-	linkcolor=BleuPrincipal,
-	citecolor=BleuSecondaire,
-	urlcolor=BleuSecondaire,
-	pdftitle={Les modèles de langage de grande taille (LLM)},
-	pdfauthor={Rapport scientifique}
-}
-
-%==================== TITRE DU DOCUMENT ====================
-
-\title{
-	{\Large\bfseries\color{BleuSecondaire}
-		RAPPORT SCIENTIFIQUE}
-	
-	\vspace{1.1cm}
-	
-	{\LARGE\bfseries\color{BleuPrincipal}
-		Les modèles de langage de grande taille (LLM)}
-}
-
-\author{
-	\normalsize
-	EL MAIMOUNI Anas\\
-	TABIK Mouad\\
-	BELFATMI Saad\\
-	ELAISSAOUI Yahya
-	\\[0.8cm]
-	\textbf{Encadré par :}\\
-	Pr. JIBOUNI
-}
-
-\date{}
-
-%==================== DEBUT DU DOCUMENT ====================
-
-\begin{document}
-	
-	%==================================================
-	%                 PAGE DE GARDE
-	%==================================================
-	
-	\newgeometry{
-		a4paper,
-		left=2.7cm,
-		right=2.7cm,
-		top=2cm,
-		bottom=2cm
-	}
-	
-	\thispagestyle{empty}
-	
-	\begin{center}
-		
-		\vspace*{-1.2cm}
-		
-		% Logo de l'établissement
-		
-		\includegraphics[
-		width=0.85\textwidth,
-		height=2.5cm,
-		keepaspectratio
-		]{IMAGE.00.png}
-		
-		\vspace{0.5cm}
-		
-		% Module
-		
-		{\large\bfseries\color{BleuPrincipal}
-			Module :}
-		
-		\vspace{0.15cm}
-		
-		{\normalsize\bfseries
-			OUTILS NUMÉRIQUES, PROGRAMMATION\\
-			COLLABORATIVE ET CULTURE DIGITALE
-		}
-		
-		\vspace{0.8cm}
-		
-		% Rapport scientifique
-		
-		{\Large\bfseries\color{BleuSecondaire}
-			RAPPORT SCIENTIFIQUE}
-		
-		\vspace{0.5cm}
-		
-		% Titre principal
-		
-		{\LARGE\bfseries\color{BleuPrincipal}
-			Les modèles de langage de grande taille (LLM)}
-		
-		\vspace{1cm}
-		
-		% Auteurs
-		
-		{\large\bfseries\color{BleuPrincipal}
-			Réalisé par :}
-		
-		\vspace{0.3cm}
-		
-		{\normalsize
-			EL MAIMOUNI Anas\\
-			TABIK Mouad\\
-			BELFATMI Saad\\
-			ELAISSAOUI Yahya
-		}
-		
-		\vspace{0.7cm}
-		
-		% Encadrant
-		
-		{\large\bfseries\color{BleuPrincipal}
-			Encadré par :}
-		
-		\vspace{0.2cm}
-		
-		{\normalsize\bfseries
-			Pr. JIBOUNI
-		}
-		
-	\end{center}
-	
-	\restoregeometry
-	
-	%==================================================
-	%                    SOMMAIRE
-	%==================================================
-	
-	\newpage
-	
-	\begin{center}
-		
-		{\color{BleuPrincipal}
-			\fontsize{27}{32}\selectfont
-			\bfseries SOMMAIRE}
-		
-		\vspace{0.3cm}
-		
-		{\color{BleuPrincipal}
-			\Large\bfseries
-			Les modèles de langage de grande taille (LLM)}
-		
-	\end{center}
-	
-	\vspace{0.5cm}
-	
-	% Afficher les sections et les sous-sections
-	
-	\setcounter{tocdepth}{2}
-	
-	\tableofcontents
-	
-	\newpage
-	
-	%==================================================
-	% CHAPITRE 1
-	%==================================================
-	
-	\section{CHAPITRE 1 : Qu'est-ce qu'un LLM et comment fonctionne-t-il ?}
-	
-	\subsection{Introduction générale}
-	
-	\subsection{Définition et caractéristiques des LLM}
-	
-	\subsection{Définition générale}
-	
-	\subsection{Principe général de fonctionnement}
-	
-	\subsection{Les données d'entraînement}
-	
-	\subsection{Principales fonctionnalités des LLM}
-	
-	\subsection{Exploitation des connaissances}
-	
-	\subsection{Génération du langage naturel}
-	
-	\subsection{Raisonnement complexe}
-	
-	\subsection{Assistance à la programmation}
-	
-	\subsection{Applications dans différents domaines}
-	
-	%==================================================
-	% CHAPITRE 2
-	%==================================================
-	
-	\section{CHAPITRE 2 : Capacités et limites des LLM}
-	
-	\subsection{Introduction}
-	
-	\subsection{Les capacités des LLM}
-	
-	\subsection{La compréhension et la génération du langage}
-	
-	\subsection{L'apprentissage en contexte et la polyvalence}
-	
-	\subsection{Le raisonnement, la programmation et la multimodalité}
-	
-	\subsection{L'origine de ces capacités}
-	
-	\subsection{Les limites techniques des LLM}
-	
-	\subsection{Les hallucinations}
-	
-	\subsection{Des connaissances figées}
-	
-	\subsection{Les limites du raisonnement et du contexte}
-	
-	\subsection{Les limites éthiques, sociales et environnementales}
-	
-	\subsection{Les biais}
-	
-	\subsection{La confidentialité des données}
-	
-	\subsection{Le coût énergétique}
-	
-	\subsection{L'absence de compréhension et de transparence}
-	
-	\subsection{Synthèse et bonnes pratiques}
-	
-	\subsection{Conclusion}
-	
-	%==================================================
-	% CHAPITRE 3
-	%==================================================
-	
-	\section{CHAPITRE 3 : Applications des LLM}
-	
-	\subsection{Applications des Large Language Models}
-	
-	\subsection{Applications dans les études}
-	
-	\subsection{Applications dans le travail}
-	
-	\subsection{Applications dans la création}
-	
-	\subsection{Applications dans la vie quotidienne}
-	
-	\subsection{Synthèse des principales applications}
-	
-	\subsection{Conclusion}
-	
-	%==================================================
-	% CHAPITRE 4
-	%==================================================
-	
-	\section{CHAPITRE 4 : Évaluation et optimisation des performances des LLM}
-	
-	\subsection{Introduction générale}
-	
-	\subsection{Les critères d'évaluation des LLM}
-	
-	\subsection{La précision et la pertinence des réponses}
-	
-	\subsection{La cohérence et la clarté du contenu généré}
-	
-	\subsection{La fiabilité et la qualité des informations}
-	
-	\subsection{Les méthodes d'évaluation des performances}
-	
-	\subsection{Les tests et les benchmarks}
-	
-	\subsection{L'évaluation humaine et automatique}
-	
-	\subsection{L'analyse des erreurs et des résultats}
-	
-	\subsection{Les stratégies d'optimisation des LLM}
-	
-	\subsection{L'amélioration des prompts (Prompt Engineering)}
-	
-	\subsection{L'ajustement des modèles (Fine-tuning)}
-	
-	\subsection{L'amélioration de la qualité des données d'entraînement}
-	
-	\subsection{Conclusion du chapitre}
-	
-	%==================================================
-	% FIN DU DOCUMENT
-	%==================================================
-	
-\end{document}
-
-
-
-
-
-
-
-
-
 \documentclass[12pt,a4paper]{article}
 
 
@@ -1293,6 +931,253 @@
 	
 	
 	
+	\section{Applications des Large Language Models}
+	
+	Les Large Language Models (LLM) occupent aujourd'hui
+	une place importante dans plusieurs domaines de la vie.
+	Grâce à leur capacité à comprendre et à générer du langage
+	naturel, ils permettent d'assister les utilisateurs dans
+	différentes tâches, notamment dans les études, le travail,
+	la création et la vie quotidienne.
+	
+	Ces modèles, tels que ChatGPT, Gemini et Claude, offrent
+	de nombreuses possibilités pour faciliter l'accès à
+	l'information, améliorer la productivité et stimuler
+	la créativité.
+	
+	
+	\subsection{Applications dans les études}
+	
+	Les LLM représentent des outils utiles pour les étudiants
+	et les enseignants. Ils facilitent l'apprentissage,
+	expliquent des notions complexes et accompagnent les
+	utilisateurs dans leurs activités académiques.
+	
+	Parmi leurs principales utilisations dans le domaine
+	des études, on peut citer :
+	
+	\begin{itemize}[leftmargin=1cm]
+		
+		\item \textbf{Explication des cours :}
+		Les LLM peuvent expliquer des concepts difficiles
+		dans différentes matières, comme les mathématiques,
+		l'informatique, la physique ou les langues.
+		
+		\item \textbf{Résumé des documents :}
+		Ils peuvent résumer des cours, des articles
+		scientifiques et des documents volumineux afin
+		de faciliter la révision.
+		
+		\item \textbf{Aide à la rédaction :}
+		Ils peuvent aider les étudiants à organiser leurs
+		idées, structurer leurs rapports et améliorer
+		la qualité de leurs textes.
+		
+		\item \textbf{Apprentissage des langues :}
+		Ils permettent de pratiquer une langue étrangère,
+		corriger les erreurs grammaticales et proposer
+		des exercices adaptés.
+		
+		\item \textbf{Préparation aux examens :}
+		Ils peuvent générer des quiz, des questions
+		d'entraînement et des exercices avec des explications.
+		
+	\end{itemize}
+	
+	\textbf{Exemple d'utilisation :}
+	
+	Un étudiant qui prépare un examen en intelligence
+	artificielle peut demander à ChatGPT d'expliquer
+	le fonctionnement du réseau de neurones Transformer,
+	de résumer son cours et de générer des questions
+	pour tester ses connaissances.
+	
+	
+	\subsection{Applications dans le travail}
+	
+	Dans le monde professionnel, les LLM contribuent
+	à améliorer la productivité et à simplifier plusieurs
+	tâches administratives, techniques et organisationnelles.
+	
+	Leurs principales applications dans le travail sont :
+	
+	\begin{itemize}[leftmargin=1cm]
+		
+		\item \textbf{Rédaction professionnelle :}
+		Ils peuvent rédiger des e-mails, des rapports,
+		des comptes rendus et des documents professionnels.
+		
+		\item \textbf{Analyse de documents :}
+		Ils peuvent aider à analyser de longs textes,
+		extraire des informations importantes et organiser
+		les données sous forme de résumés.
+		
+		\item \textbf{Programmation informatique :}
+		Ils peuvent proposer du code, expliquer des erreurs,
+		corriger des programmes et accompagner les développeurs
+		dans la résolution de problèmes.
+		
+		\item \textbf{Service client :}
+		Ils peuvent alimenter des assistants virtuels capables
+		de répondre automatiquement aux questions des clients.
+		
+		\item \textbf{Organisation du travail :}
+		Ils peuvent aider à préparer des plannings,
+		organiser des tâches et structurer des projets.
+		
+	\end{itemize}
+	
+	\textbf{Exemple d'utilisation :}
+	
+	Un employé peut utiliser un LLM pour rédiger rapidement
+	un e-mail professionnel, résumer une réunion à partir
+	de ses notes et préparer un rapport destiné à son équipe.
+	
+	
+	
+	\subsection{Applications dans la création}
+	
+	Les LLM constituent également des outils intéressants
+	pour les activités créatives. Ils peuvent accompagner
+	les créateurs dans la production de nouvelles idées
+	et la réalisation de différents contenus.
+	
+	Voici quelques exemples d'applications :
+	
+	\begin{itemize}[leftmargin=1cm]
+		
+		\item \textbf{Création de contenu :}
+		Ils peuvent générer des articles, des publications
+		pour les réseaux sociaux, des descriptions de produits
+		et des scénarios.
+		
+		\item \textbf{Écriture créative :}
+		Ils peuvent aider à écrire des histoires, des dialogues,
+		des poèmes et des idées de romans.
+		
+		\item \textbf{Marketing et publicité :}
+		Ils peuvent proposer des slogans, des campagnes
+		publicitaires et des idées pour promouvoir
+		une marque ou un produit.
+		
+		\item \textbf{Développement d'idées :}
+		Ils peuvent suggérer des concepts originaux,
+		proposer différentes approches et accompagner
+		les créateurs dans leurs projets.
+		
+		\item \textbf{Conception et multimédia :}
+		Ils peuvent aider à préparer des descriptions
+		pour la génération d'images, des scripts vidéo
+		et des contenus multimédias.
+		
+	\end{itemize}
+	
+	\textbf{Exemple d'utilisation :}
+	
+	Un créateur de contenu peut demander à un LLM de proposer
+	des idées de vidéos, de rédiger un scénario et de préparer
+	une description adaptée à une publication sur les réseaux
+	sociaux.
+	
+	
+	\subsection{Applications dans la vie quotidienne}
+	
+	Les LLM ne sont pas uniquement réservés aux étudiants
+	et aux professionnels. Ils peuvent également faciliter
+	plusieurs activités de la vie quotidienne en offrant
+	une assistance accessible et personnalisée.
+	
+	Parmi leurs utilisations courantes, on trouve :
+	
+	\begin{itemize}[leftmargin=1cm]
+		
+		\item \textbf{Recherche d'informations :}
+		Ils permettent d'obtenir rapidement des explications
+		et des réponses à différentes questions.
+		
+		\item \textbf{Organisation personnelle :}
+		Ils peuvent aider à organiser un emploi du temps,
+		préparer une liste de tâches et planifier des activités.
+		
+		\item \textbf{Cuisine :}
+		Ils peuvent proposer des recettes à partir des
+		ingrédients disponibles et expliquer les étapes
+		de préparation.
+		
+		\item \textbf{Voyage :}
+		Ils peuvent aider à préparer un itinéraire,
+		proposer des activités touristiques et organiser
+		un programme de visite.
+		
+		\item \textbf{Communication :}
+		Ils peuvent traduire des messages, corriger des textes
+		et aider à formuler des réponses adaptées
+		à différentes situations.
+		
+	\end{itemize}
+	
+	\textbf{Exemple d'utilisation :}
+	
+	Une personne qui souhaite organiser un voyage peut
+	demander à un LLM de préparer un programme touristique,
+	de proposer des activités selon son budget et de traduire
+	des expressions utiles dans la langue du pays visité.
+	
+	
+	
+	\subsection{Synthèse des principales applications}
+	
+	Le tableau suivant présente une synthèse des domaines
+	d'utilisation des Large Language Models et de leurs
+	exemples les plus représentatifs.
+	
+	\begin{table}[htbp]
+		\centering
+		
+		\renewcommand{\arraystretch}{1.5}
+		
+		\begin{tabular}{|p{3cm}|p{9cm}|}
+			
+			\hline
+			
+			\rowcolor{BleuPrincipal}
+			
+			\textcolor{white}{\textbf{Domaine}} &
+			\textcolor{white}{\textbf{Exemples d'utilisation}} \\
+			
+			\hline
+			
+			Études &
+			Résumé des cours, explication des concepts,
+			préparation aux examens. \\
+			
+			\hline
+			
+			Travail &
+			Rédaction d'e-mails, analyse de documents,
+			programmation et service client. \\
+			
+			\hline
+			
+			Création &
+			Rédaction d'articles, création de scénarios,
+			marketing et génération d'idées. \\
+			
+			\hline
+			
+			Vie quotidienne &
+			Organisation personnelle, traduction,
+			cuisine et planification de voyages. \\
+			
+			\hline
+			
+		\end{tabular}
+		
+		\caption{Principaux domaines d'application des LLM}
+		
+	\end{table}
+	
+	
 	\newpage 
 	\begin{center}
 		{\Large\bfseries\color{NoirTexte}
@@ -1669,6 +1554,3 @@
 	\url{https://github.com/saadbelfatmicyberproject/travail-groupe-latex}
 	
 \end{document}
-
-
-
